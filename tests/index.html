@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QA runner · Honey Virani portfolio</title>
+  <meta name="robots" content="noindex" />
+  <style>
+    :root { --ink: #141414; --muted: #6b6b66; --line: #e8e8e4; --ok: #18a957; --bad: #d63a2f; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 40px 24px 80px; font: 15px/1.5 "Manrope", system-ui, sans-serif; color: var(--ink); }
+    main { max-width: 900px; margin: 0 auto; }
+    h1 { margin: 0; font-size: 32px; letter-spacing: -.03em; }
+    p { color: var(--muted); max-width: 640px; }
+    ol { color: var(--muted); padding-left: 20px; }
+    button { height: 40px; padding: 0 18px; border: 0.5px solid var(--ink); border-radius: 999px; background: var(--ink); color: #fff; font: 600 14px inherit; font-family: inherit; cursor: pointer; }
+    button:disabled { opacity: .5; }
+    #summary { margin: 18px 0; font: 600 13px ui-monospace, monospace; }
+    details { border-top: 1px solid var(--line); }
+    summary { display: grid; grid-template-columns: 24px 1fr 70px 160px; gap: 10px; padding: 10px 0; cursor: pointer; list-style: none; }
+    summary b { color: var(--ok); } .fail summary b { color: var(--bad); }
+    summary em { font-style: normal; font-family: ui-monospace, monospace; color: var(--muted); }
+    summary i { font-style: normal; color: var(--muted); text-align: right; }
+    ul { margin: 0 0 12px 34px; padding: 0; font-size: 13px; }
+    code { padding: 1px 6px; border-radius: 5px; background: #f2f2f0; }
+    .qa-frame { position: fixed; left: 0; top: 0; height: 900px; border: 0; opacity: 0; pointer-events: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Portfolio QA runner</h1>
+    <p>Loads every page at 375, 390, 720, 900 and 1280px and runs seven checks. Serve the site locally (for example <code>python3 -m http.server</code>) and open <code>/tests/</code>.</p>
+    <ol>
+      <li>No horizontal overflow</li>
+      <li>No readable text under 11px</li>
+      <li>Every image has alt text</li>
+      <li>Every link and button has an accessible name</li>
+      <li>One h1 and no skipped heading levels</li>
+      <li>No duplicate ids</li>
+      <li>WCAG AA text contrast on solid backgrounds</li>
+    </ol>
+    <button id="run" type="button">Run all checks</button>
+    <div id="summary" aria-live="polite"></div>
+    <div id="results"></div>
+    <div id="frames"></div>
+  </main>
+  <script src="qa.js?v=4"></script>
+</body>
+</html>

@@ -1,0 +1,435 @@
+/* =========================================================
+   Theme: Honey's own visual direction (see content/VISUAL.md)
+   Loaded after styles.css and case.css on every page.
+   Only changes how things look. Layout and behavior stay in the
+   original files.
+   ========================================================= */
+
+:root {
+  /* palette from the Roux co-op deck */
+  --blue: #2b5cf0;
+  --blue-2: #5b8cff;
+  --sky: #cfe5fb;
+  --blush: #f7d3e3;
+  --blossom: #f6c4d8;
+  --paper: #f6f7fb;
+
+  /* remap the original tokens */
+  --ink: #0e0e10;
+  --muted: #5d5f6b;
+  --tone-2: #5d5f6b;          /* small text, ≥4.5:1 on white and --paper */
+  --tone-display: var(--blue); /* second line of headlines, ≥4.5:1 on white */
+  --brand: var(--blue);
+  --pink: #e8559a;
+  --lime: var(--blush);
+  --tile: var(--paper);
+  --p1: var(--paper);
+  --line: #e3e6f0;
+
+  --display: "Inter", system-ui, sans-serif;
+  --body: "Inter", system-ui, sans-serif;
+  --mono: "Space Mono", ui-monospace, monospace;
+  --pixel: "Handjet", "Space Mono", monospace;
+
+  --border: 1px solid #e3e6f0;
+  --shadow: 0 6px 18px -10px rgba(30, 50, 120, .35);
+  --soft: 0 14px 34px -18px rgba(30, 50, 120, .35);
+  --grad-blue: linear-gradient(180deg, var(--blue-2), var(--blue));
+  --grad-grey: linear-gradient(90deg, #e9e9ec, #f7f7f8 50%, #e9e9ec);
+
+  /* photo spots: soft placeholders until real photos are added.
+     To use a photo: --photo-sky: url(../assets/photos/sky.jpg) center / cover; */
+  --photo-sky: radial-gradient(60% 40% at 20% 18%, rgba(255,255,255,.9), transparent 70%),
+               radial-gradient(50% 35% at 80% 30%, rgba(255,255,255,.75), transparent 70%),
+               linear-gradient(180deg, #a9cdf6 0%, #d6e9fc 55%, #f3f8ff 100%);
+  --photo-meadow: linear-gradient(180deg, #eef4ea 0%, #f7f9f2 60%, #fff 100%);
+  --photo-ocean: linear-gradient(180deg, #e4eefc 0%, #f1f6fe 100%);
+  --photo-forest: linear-gradient(180deg, #e8f1ea 0%, #f4f8f4 100%);
+  --photo-creek: linear-gradient(180deg, #edf3fb 0%, #fbf3f7 100%);
+
+  /* pink sunburst doodle */
+  --sun: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23f6c4d8' stroke-width='11' stroke-linecap='round'%3E%3Cpath d='M100 14v44M100 142v44M14 100h44M142 100h44M39 39l31 31M130 130l31 31M161 39l-31 31M70 130l-31 31M66 18l14 41M120 141l14 41M18 134l41-14M141 80l41-14M18 66l41 14M141 120l41 14M66 182l14-41M120 59l14-41'/%3E%3Ccircle cx='100' cy='100' r='22'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+body { background: #fff; color: var(--ink); }
+
+/* ---------- headlines ---------- */
+.h-display { font-weight: 800; letter-spacing: -0.04em; }
+.tone-2 { color: var(--blue); }
+
+/* ---------- pills ---------- */
+.sticker {
+  border: 0;
+  background: #fff;
+  box-shadow: var(--shadow), 0 0 0 1px rgba(30, 50, 120, .06);
+}
+button.sticker:hover, a.sticker:hover { transform: translateY(-1px); box-shadow: var(--soft), 0 0 0 1px rgba(30, 50, 120, .08); }
+button.sticker:active, a.sticker:active { transform: translateY(0); box-shadow: var(--shadow); }
+
+.btn-brand {
+  background: var(--grad-blue);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 6px 14px -8px rgba(43, 92, 240, .8);
+}
+
+/* header */
+.logo { font-weight: 800; }
+.logo-mark { background: var(--grad-blue); color: #fff; }
+.nav { background: var(--grad-grey); }
+.nav a { font-weight: 600; }
+.nav-indicator { background: var(--grad-blue); }
+
+/* small tags become blue gradient pills, like "UI Developer" in the deck */
+.show-tag, .pc-tag {
+  background: var(--grad-blue);
+  color: #fff;
+  border: 0;
+  box-shadow: 0 6px 14px -8px rgba(43, 92, 240, .8);
+}
+
+/* sentence chips */
+.chip { border: 0; box-shadow: 0 6px 14px -8px rgba(30, 50, 120, .6); }
+.chip-blue { background: var(--grad-blue); color: #fff; }
+.chip-pink { background: var(--blush); color: var(--ink); }
+.chip-lime { background: var(--sky); color: var(--ink); }
+.chip-outline { background: #fff; color: var(--blue); font-family: var(--mono); }
+.logo-chip { box-shadow: var(--shadow); }
+
+/* ---------- window cards ---------- */
+.show, .m-card, .pr-card, .prio-card, .two-card, .dec, .who-col {
+  position: relative;
+  padding-top: 40px;
+  border-radius: 16px;
+  background: var(--blush);
+  box-shadow: var(--soft);
+}
+.show:nth-child(even), .m-card:nth-child(even), .pr-card:nth-child(even),
+.prio-card:nth-child(even), .two-card:nth-child(even), .dec:nth-child(even), .who-col:nth-child(even) {
+  background: var(--sky);
+}
+/* three dots on the left, menu lines on the right of the bar */
+.show::before, .m-card::before, .pr-card::before, .prio-card::before,
+.two-card::before, .dec::before, .who-col::before {
+  content: "";
+  position: absolute;
+  top: 14px; left: 16px; right: 16px;
+  height: 10px;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 3px 5px, var(--blue) 2.6px, transparent 3.2px) 0 0 / 11px 10px repeat-x,
+    linear-gradient(var(--blue), var(--blue)) right 0 top 1px / 14px 1.6px no-repeat,
+    linear-gradient(var(--blue), var(--blue)) right 0 top 4.5px / 14px 1.6px no-repeat,
+    linear-gradient(var(--blue), var(--blue)) right 0 top 8px / 14px 1.6px no-repeat;
+  -webkit-mask: linear-gradient(90deg, #000 33px, transparent 33px, transparent calc(100% - 14px), #000 calc(100% - 14px));
+          mask: linear-gradient(90deg, #000 33px, transparent 33px, transparent calc(100% - 14px), #000 calc(100% - 14px));
+}
+/* white panel inside the card */
+.show-art, .m-art, .pc-art, .two-art { background: #fff; border-radius: 12px; }
+.prio-card, .dec, .who-col { padding: 40px 22px 22px; }
+.prio-card > *:not(.prio-ico), .dec > * { position: relative; }
+
+/* card titles in the pixel font */
+.m-card h3, .pr-card h3, .show-copy h3, .prio-card h3, .two-card h3 {
+  font-family: var(--pixel);
+  font-weight: 400;
+  font-size: 30px;
+  letter-spacing: .01em;
+  line-height: 1;
+}
+
+/* ---------- photo spots (placeholders) ---------- */
+.hero-stage { background: var(--photo-sky); }
+.intro { background: var(--photo-sky); background-attachment: fixed; }
+.research { background: var(--photo-meadow); }
+.skills { background: var(--photo-ocean); }
+.process { background: var(--photo-creek); }
+.play { background: var(--photo-forest); }
+
+/* sunburst doodles */
+.hero-stage::before, .hero-stage::after {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  width: 220px; height: 220px;
+  background: var(--sun) center / contain no-repeat;
+  pointer-events: none;
+  opacity: .9;
+}
+.hero-stage::before { left: 6%; top: 14%; transform: rotate(-12deg); }
+.hero-stage::after { right: 5%; bottom: 10%; width: 260px; height: 260px; }
+
+.portrait-photo { border: 6px solid #fff; border-radius: 18px; box-shadow: var(--soft); }
+.hand-note { color: var(--blue); }
+.hi { font-weight: 800; }
+
+/* ---------- lists and stepper ---------- */
+.case:hover::before { background: var(--paper); }
+.case-num { font-family: var(--pixel); font-size: 22px; color: var(--blue); }
+.stepper button.active {
+  color: #fff;
+  background: var(--grad-blue);
+  border-color: transparent;
+  box-shadow: 0 6px 14px -8px rgba(43, 92, 240, .8);
+}
+.pl-chips span, .cs-skills span { border: 0; box-shadow: var(--shadow); }
+.pg-tabs button.on { background: var(--grad-blue); color: #fff; }
+
+/* ---------- contact ---------- */
+.contact { background: linear-gradient(180deg, var(--blue) 0%, #2350d8 100%); }
+.clock { border: 0; box-shadow: var(--soft); border-radius: 14px; }
+.wm-line { font-family: var(--pixel); font-weight: 400; letter-spacing: 0; line-height: .9; }
+
+/* ---------- case studies ---------- */
+.cs-hero { position: relative; background: var(--photo-sky); overflow: hidden; }
+.cs-hero > .wrap { position: relative; z-index: 1; }
+.cs-hero::after {
+  content: "";
+  position: absolute;
+  right: 4%; top: 90px;
+  width: 240px; height: 240px;
+  background: var(--sun) center / contain no-repeat;
+  pointer-events: none;
+}
+.cs-kicker { font-family: var(--pixel); font-size: 20px; color: var(--ink); }
+/* section labels become grey title pills, like "QUEST 1 : QUORD" */
+.cs-label {
+  justify-self: start;
+  width: fit-content;
+  padding: 4px 16px 2px;
+  border-radius: 999px;
+  background: var(--grad-grey);
+  font-family: var(--pixel);
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--ink);
+}
+.cs-ai { background: var(--photo-ocean); }
+.cs-sec { border-top-color: var(--line); }
+.cs-quote, .cs-big-quote { font-weight: 800; }
+.status-pill { background: var(--grad-blue); color: #fff; }
+.next-card { background: var(--grad-blue); box-shadow: var(--soft); }
+.next-name { font-family: var(--pixel); font-weight: 400; letter-spacing: 0; }
+.cs-win-bar, .win-bar { background: var(--blush); color: var(--ink); }
+
+@media (max-width: 760px) {
+  .hero-stage::before, .hero-stage::after, .cs-hero::after { width: 140px; height: 140px; }
+  .intro { background-attachment: scroll; }
+}
+
+/* Handjet, set like the deck: bold, uppercase for short labels */
+.m-card h3, .pr-card h3, .prio-card h3, .two-card h3, .show-copy h3,
+.cs-label, .cs-kicker, .case-num, .next-name, .wm-line { font-weight: 650; }
+.m-card h3, .pr-card h3, .prio-card h3, .two-card h3, .cs-label {
+  text-transform: uppercase;
+  letter-spacing: .03em;
+}
+.m-card h3, .pr-card h3, .prio-card h3, .two-card h3 { font-size: 28px; }
+.cs-label { font-size: 19px; padding: 5px 18px 3px; }
+.cs-kicker { font-size: 21px; }
+
+/* ---------- lighter, smaller titles ----------
+   Honey's deck sets titles in a light weight ("QUARD", "GO207").
+   These come last so they win over the bolder rules above. */
+:root { --h1: clamp(28px, 3vw, 44px); }
+.h-display, .intro-big, .cs-title, .cs-quote, .cs-big-quote,
+.case-name, .cp-name, .next-name, .cw-title, .show-copy h3,
+.ck-time, .c-big, .b-hello h3, .n-title, .pl-name, .hi {
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+.cs-quote b, .cs-big-quote b { font-weight: 500; }
+.intro-big { font-size: clamp(24px, 2.8vw, 40px); }
+.cs-title { font-size: clamp(44px, 7vw, 104px); letter-spacing: -0.03em; }
+.cs-title-long { font-size: clamp(40px, 6vw, 88px); }
+.cs-tagline { font-size: clamp(22px, 2.4vw, 34px); }
+.cs-quote { font-size: clamp(20px, 2vw, 28px); }
+.cs-big-quote { font-size: clamp(22px, 2.5vw, 36px); }
+.case-name { font-size: clamp(22px, 2.2vw, 32px); }
+.next-name { font-size: clamp(30px, 4vw, 56px); }
+.contact .h-display { font-size: clamp(24px, 2.6vw, 38px); }
+.wm-line { font-size: clamp(56px, 12vw, 180px); }
+
+/* Handjet labels: regular weight, not bold */
+.m-card h3, .pr-card h3, .prio-card h3, .two-card h3,
+.cs-label, .cs-kicker, .case-num, .next-name, .wm-line { font-weight: 400; }
+
+@media (max-width: 600px) {
+  .hero .h-display, .hero-b .h-display { font-size: 27px; }
+  .contact .h-display { font-size: 24px; }
+}
+
+/* intro: third line, smaller than the big sentence */
+.intro-big { max-width: 980px; }
+.intro-more {
+  margin: 0;
+  max-width: 760px;
+  font-size: clamp(18px, 1.7vw, 24px);
+  line-height: 1.6;
+  color: var(--ink);
+}
+@media (max-width: 600px) { .intro-big { font-size: 23px; } .intro-more { font-size: 17px; } }
+.punct { white-space: nowrap; }
+.punct > .chip, .punct > .logo-chip { margin-right: 1px; }
+.intro .chip-lime { background: #fff; color: var(--blue); }
+
+/* research intro: two short paragraphs */
+div.sec-lede p { margin: 0; }
+div.sec-lede p + p { margin-top: 12px; }
+
+/* constraints & assumptions cards get the same window bar */
+.ca-col { box-shadow: var(--soft); }
+.ca-col::before {
+  content: "";
+  position: absolute;
+  top: 14px; left: 16px; right: 16px;
+  height: 10px;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 3px 5px, var(--blue) 2.6px, transparent 3.2px) 0 0 / 11px 10px repeat-x,
+    linear-gradient(var(--blue), var(--blue)) right 0 top 1px / 14px 1.6px no-repeat,
+    linear-gradient(var(--blue), var(--blue)) right 0 top 4.5px / 14px 1.6px no-repeat,
+    linear-gradient(var(--blue), var(--blue)) right 0 top 8px / 14px 1.6px no-repeat;
+  -webkit-mask: linear-gradient(90deg, #000 33px, transparent 33px, transparent calc(100% - 14px), #000 calc(100% - 14px));
+          mask: linear-gradient(90deg, #000 33px, transparent 33px, transparent calc(100% - 14px), #000 calc(100% - 14px));
+}
+
+/* ---------- work: image cards (replaces the list rows) ---------- */
+.cases { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; border-top: 0; }
+/* odd card out sits centered at the same size */
+.cases > li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 10px); }
+.cases .case {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 6px;
+  height: 100%; padding: 40px 16px 22px;
+  border: 0; border-radius: 16px;
+  background: var(--blush); box-shadow: var(--soft);
+}
+.cases > li:nth-child(even) .case { background: var(--sky); }
+.cases .case:hover { padding: 40px 16px 22px; transform: translateY(-4px); }
+.cases .case::before, .cases .case:hover::before {
+  content: ""; position: absolute; inset: 14px 16px auto 16px; height: 10px; z-index: auto;
+  opacity: 1; transform: none; border-radius: 0; pointer-events: none;
+  background:
+    radial-gradient(circle at 3px 5px, var(--blue) 2.6px, transparent 3.2px) 0 0 / 11px 10px repeat-x,
+    linear-gradient(var(--blue), var(--blue)) right 0 top 1px / 14px 1.6px no-repeat,
+    linear-gradient(var(--blue), var(--blue)) right 0 top 4.5px / 14px 1.6px no-repeat,
+    linear-gradient(var(--blue), var(--blue)) right 0 top 8px / 14px 1.6px no-repeat;
+  -webkit-mask: linear-gradient(90deg, #000 33px, transparent 33px, transparent calc(100% - 14px), #000 calc(100% - 14px));
+          mask: linear-gradient(90deg, #000 33px, transparent 33px, transparent calc(100% - 14px), #000 calc(100% - 14px));
+}
+.case-img { display: block; width: 100%; aspect-ratio: 16 / 10; margin-bottom: 10px; border-radius: 12px; overflow: hidden; background: #fff; }
+.case-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s var(--ease); }
+.case:hover .case-img img { transform: scale(1.03); }
+.cases .case-tags { flex-direction: row; flex-wrap: wrap; align-items: flex-start; gap: 4px 14px; margin-top: 4px; padding-right: 44px; text-align: left; white-space: normal; }
+.cases .case-go { position: absolute; right: 16px; bottom: 18px; background: #fff; }
+@media (max-width: 720px) {
+  .cases { grid-template-columns: 1fr; }
+  .cases > li:last-child:nth-child(odd) { width: 100%; }
+}
+/* darker blue on the pink/sky cards for 4.5:1 contrast */
+.cases .case-num, .cases .case-name .tone-2 { color: #1a3cb8; }
+/* work cards: one color, easier to read */
+.cases .case, .cases > li:nth-child(even) .case { background: #fff; border: 1px solid rgba(43, 92, 240, .14); }
+.cases .case-img { background: var(--paper); border: 1px solid rgba(14, 14, 16, .06); }
+.cases .case-num { font-size: 20px; color: var(--blue); }
+.cases .case-name { font-size: clamp(24px, 2.2vw, 30px); color: var(--ink); }
+.cases .case-name .tone-2 { color: var(--blue); }
+.cases .case-line { font-size: 16px; line-height: 1.45; color: #3d3f47; }
+.cases .case-tags { font: 500 13.5px/1.4 var(--body); color: #555863; }
+.cases .case-tags span:last-child { color: var(--ink); font-weight: 600; }
+.cases .case-go { background: var(--paper); }
+
+/* ---------- companies I've worked with (replaces the client wall) ---------- */
+.logo-wall { margin-top: 64px; }
+.lw-title { margin: 0 0 20px; font-family: var(--pixel); font-weight: 400; font-size: 30px; text-transform: uppercase; letter-spacing: .03em; color: var(--ink); }
+.lw-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 14px; margin: 0; padding: 0; list-style: none; }
+.lw-grid li { display: grid; place-items: center; height: 104px; padding: 18px 22px; border-radius: 14px; background: #fff; border: 1px solid rgba(43, 92, 240, .14); box-shadow: var(--soft); }
+.lw-grid li.dark { background: #0e0e10; border-color: #0e0e10; }
+.lw-grid li.kinovi { background: #140203; padding: 10px; }
+.lw-grid img { display: block; max-width: 100%; max-height: 64px; width: auto; height: auto; object-fit: contain; }
+.lw-grid li.lw-name { font: 600 17px/1.2 var(--body); color: var(--ink); text-align: center; }
+@media (max-width: 600px) {
+  .lw-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .lw-grid li { height: 88px; }
+}
+/* 7 + 6 centered rows instead of a lone last tile */
+.lw-grid { display: flex; flex-wrap: wrap; justify-content: center; }
+.lw-grid li { flex: 0 0 148px; }
+@media (max-width: 600px) { .lw-grid li { flex-basis: calc(50% - 7px); } }
+
+/* companies: names under logos, slow scrolling strip */
+.lw-marquee {
+  display: flex; overflow: hidden; padding: 8px 0 16px;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+          mask: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+.lw-track {
+  display: flex; flex: none; gap: 16px; margin: 0; padding: 0 16px 0 0; list-style: none;
+  animation: lw-scroll 45s linear infinite;
+}
+.lw-marquee:hover .lw-track { animation-play-state: paused; }
+@keyframes lw-scroll { to { transform: translateX(-100%); } }
+.lw-track li { display: flex; flex-direction: column; align-items: center; gap: 10px; width: 168px; flex: none; }
+.lw-logo {
+  display: grid; place-items: center; width: 100%; height: 104px; padding: 16px 20px;
+  border-radius: 14px; background: #fff; border: 1px solid rgba(43, 92, 240, .14); box-shadow: var(--soft);
+}
+.lw-logo.dark { background: #0e0e10; border-color: #0e0e10; }
+.lw-logo.kinovi { background: #140203; padding: 10px; }
+.lw-logo img { display: block; max-width: 100%; max-height: 64px; width: auto; height: auto; object-fit: contain; }
+.lw-mono span { font: 400 40px/1 var(--pixel); color: var(--blue); letter-spacing: .04em; }
+.lw-label { font: 600 14.5px/1.3 var(--body); color: var(--ink); text-align: center; }
+@media (prefers-reduced-motion: reduce) {
+  .lw-marquee { -webkit-mask: none; mask: none; overflow-x: auto; }
+  .lw-track { animation: none; }
+  .lw-track[aria-hidden="true"] { display: none; }
+}
+@media (max-width: 600px) {
+  .lw-track li { width: 140px; }
+  .lw-logo { height: 88px; }
+}
+/* companies strip, take 2: no boxes, one calm gray treatment, color on hover */
+.lw-track { gap: 56px; padding-right: 56px; }
+.lw-track li { width: auto; min-width: 120px; gap: 12px; }
+.lw-logo, .lw-logo.dark, .lw-logo.kinovi {
+  width: auto; height: 64px; padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none;
+}
+.lw-logo img { max-width: 180px; max-height: 52px; filter: grayscale(1); opacity: .75; transition: filter .3s, opacity .3s; }
+.lw-logo.white img { filter: brightness(0); opacity: .7; }
+.lw-track li:hover .lw-logo img { filter: none; opacity: 1; }
+.lw-track li:hover .lw-logo.white img { filter: brightness(0); opacity: 1; }
+.lw-word { font: 700 22px/1 var(--body); letter-spacing: -.01em; color: #55575f; white-space: nowrap; }
+.lw-label { font: 500 13px/1.3 var(--body); color: #555863; white-space: nowrap; }
+@media (max-width: 600px) {
+  .lw-track { gap: 36px; padding-right: 36px; }
+  .lw-logo, .lw-logo.dark, .lw-logo.kinovi { height: 52px; }
+  .lw-logo img { max-width: 130px; max-height: 42px; }
+}
+/* sixth "more work" card fills the last row */
+.cases .case-more-art {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  background: linear-gradient(145deg, #cfe5fb, #f7d3e3);
+}
+.case-more-art b { font: 400 clamp(64px, 8vw, 110px)/1 var(--pixel); color: var(--blue); }
+.case-more-art span { font: 400 26px/1 var(--pixel); text-transform: uppercase; letter-spacing: .04em; color: #1a3cb8; }
+/* card image areas: one solid dark color (matches the cover images) */
+.cases .case-img, .cases .case-more-art { background: #14161c; border-color: #14161c; }
+.cases .case-more-art b { color: #fff; }
+.cases .case-more-art span { color: #8fb0ff; }
+/* centered companies heading */
+.lw-title { text-align: center; }
+
+/* ---------- header: centered nav ---------- */
+@media (min-width: 861px) {
+  .site-header .nav { position: absolute; left: 50%; top: 0; transform: translateX(-50%); }
+}
+/* phone header: a "Say hi" email link instead of the Copy button */
+.say-hi { display: none; }
+@media (max-width: 860px) {
+  .site-header .email { display: none; }
+  .say-hi {
+    display: inline-flex; align-items: center; height: 44px; margin-left: auto; padding: 0 16px;
+    font-size: 14px; font-weight: 700; color: #fff; background: var(--grad-blue);
+  }
+}
+/* case studies: clearer way back */
+.case-page .site-header .back { background: var(--grad-blue); color: #fff; }
+.back-bottom { display: inline-flex; align-items: center; height: 48px; margin-top: 18px; padding: 0 20px; font-size: 15px; font-weight: 700; }

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AugMap · Case study · Honey Virani</title>
+  <meta name="description" content="AugMap: redesigning how people move between conversational AI and interactive maps. A Human-AI Interaction case study by Honey Virani." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Handjet:wght@100..900&family=Space+Mono:wght@400;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=9" />
+  <link rel="stylesheet" href="../css/case.css?v=27" />
+  <link rel="stylesheet" href="../css/theme.css?v=22" />
+</head>
+<body class="case-page case-augmap">
+
+  <header class="site-header">
+    <a href="../index.html" class="sticker logo" aria-label="Honey Virani — home">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      <span>HV</span>
+    </a>
+
+    <nav class="sticker nav" aria-label="Case study">
+      <span class="nav-indicator" aria-hidden="true"></span>
+      <a href="#overview">Overview</a>
+      <a href="#research">Research</a>
+      <a href="#onboarding">Onboarding</a>
+      <a href="#interaction">Plan first</a>
+      <a href="#evolution">Evolution</a>
+    </nav>
+
+    <a class="sticker back" href="../index.html#work">← All work</a>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="cs-hero" id="overview">
+      <div class="wrap">
+        <span class="cs-kicker reveal">Case study · 02 · Human-AI interaction</span>
+        <h1 class="cs-title reveal" style="--rd:.05s">AugMap</h1>
+        <p class="cs-tagline h-display reveal" style="--rd:.1s">Everything it can do,<br /><span class="tone-2">now easy to find.</span></p>
+        <p class="cs-lede reveal" style="--rd:.15s">A redesign of an AI mapping tool, so people can find what it already does and see their plan as soon as they open it.</p>
+
+        <dl class="cs-meta reveal" style="--rd:.2s">
+          <div><dt>My role</dt><dd>UI/UX designer</dd></div>
+          <div><dt>Industry</dt><dd>AI · Geospatial technology</dd></div>
+          <div><dt>Focus</dt><dd>Human-AI interaction, mobile UX, product redesign</dd></div>
+          <div><dt>Tools</dt><dd>Figma</dd></div>
+          <div><dt>Type</dt><dd>Existing product redesign</dd></div>
+        </dl>
+      </div>
+
+    </section>
+
+    <!-- ============ 02 CHALLENGE ============ -->
+    <section class="cs-sec">
+      <div class="wrap cs-grid">
+        <span class="cs-label">01 · Challenge</span>
+        <div class="cs-body reveal">
+          <h2 class="visually-hidden">The challenge</h2>
+          <p>AugMap is a geospatial AI platform that connects to people's AI assistants through the <b>Model Context Protocol (MCP)</b>. It turns plain-language requests into interactive maps for exploring neighborhoods, comparing places and planning trips.</p>
+          <blockquote class="cs-quote">People couldn't find what AugMap already did, <span class="tone-2">and getting started assumed they knew what MCP was.</span></blockquote>
+          <p>The product didn't lack features. They were just hard to find and hard to use.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="prio">
+          <article class="prio-card reveal"><span class="prio-ico">⌕</span><h3>Find the features</h3><p>Simplify navigation and feature discovery.</p></article>
+          <article class="prio-card reveal" style="--rd:.08s"><span class="prio-ico">⇄</span><h3>Demystify the AI</h3><p>Make AI integration approachable for nontechnical people.</p></article>
+          <article class="prio-card reveal" style="--rd:.16s"><span class="prio-ico">◫</span><h3>Plan first</h3><p>Show people their plan as soon as they open the app.</p></article>
+        </div>
+      </div>
+    </section>
+
+        <!-- ============ CONSTRAINTS & ASSUMPTIONS ============ -->
+    <section class="cs-sec" id="constraints">
+      <div class="wrap cs-grid">
+        <span class="cs-label">02 · Constraints</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">Working inside <span class="tone-2">an existing product.</span></h2>
+          <p>This was a redesign, not a new product, so most decisions were about reorganizing what was already there.</p>
+          <div class="ca">
+            <div class="ca-col">
+              <h3>Constraints</h3>
+              <ul>
+                <li><b>Redesign without adding features</b><span>The work focused on organizing and presenting existing capabilities better.</span></li><li><b>A small screen</b><span>On mobile, the map, the chat and the plan compete for the same space.</span></li><li><b>A technical setup step</b><span>Connecting an assistant through MCP assumed people knew what a protocol is.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 RESEARCH ============ -->
+    <section class="cs-sec" id="research">
+      <div class="wrap cs-grid">
+        <span class="cs-label">03 · Research</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">How do people find, move <span class="tone-2">and trust what the AI gives them?</span></h2>
+          <p>I looked at how people find features, move between them, and work with what the AI gives them. Mobile got the closest look.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="am-methods">
+          <article class="am-method reveal"><span class="am-m-ico">◎</span><b>Stakeholder discussions</b><p>Goals, vision and where the team saw friction.</p></article>
+          <article class="am-method reveal" style="--rd:.08s"><span class="am-m-ico">☐</span><b>Hands-on evaluation</b><p>Walking through the live product to spot usability and discoverability issues.</p></article>
+          <article class="am-method reveal" style="--rd:.16s"><span class="am-m-ico">▦</span><b>Competitive research</b><p>How mapping and AI products structure discovery, chat and saved plans.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 MCP ONBOARDING ============ -->
+    <section class="cs-sec cs-ai" id="onboarding">
+      <div class="wrap cs-grid">
+        <span class="cs-label">04 · AI onboarding</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">Connecting an assistant, <span class="tone-2">starting from what people want to do.</span></h2>
+          <p>Connecting a mapping tool to an AI assistant shouldn't require knowing what a protocol is. I explored ways to start from what people want to do instead.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="am-flows reveal">
+          <div class="am-flow am-flow-tech">
+            <span class="am-flow-tag">Technology-oriented</span>
+            <ol>
+              <li><b>Understand MCP</b></li>
+              <li><b>Configure integration</b></li>
+              <li><b>Connect assistant</b></li>
+              <li><b>Explore</b></li>
+            </ol>
+            <span class="am-flow-meta">4 steps · technical knowledge up front</span>
+          </div>
+          <div class="am-flow am-flow-user">
+            <span class="am-flow-tag">User-centered direction</span>
+            <ol>
+              <li><b>Choose your assistant</b></li>
+              <li><b>Guided connection</b></li>
+              <li><b>Start exploring</b></li>
+            </ol>
+            <span class="am-flow-meta">3 steps · no protocol jargon</span>
+          </div>
+        </div>
+        <p class="cs-caption">The diagram shows the design objective, not a verified implemented flow.</p>
+      </div>
+    </section>
+
+    <!-- ============ 06 MOBILE ============ -->
+    <section class="cs-sec">
+      <div class="wrap cs-grid">
+        <span class="cs-label">05 · Mobile redesign</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">Reorganize, <span class="tone-2">don't add.</span></h2>
+          <p>No new features. Just a better way to organize what was already there on a small screen.</p>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="am-stage reveal">
+          <!-- A · priorities -->
+          <div class="am-stage-row">
+            <span class="am-step">A · Redesign priorities</span>
+            <ol class="am-goals">
+              <li><i>P1</i>Clearer information hierarchy</li>
+              <li><i>P2</i>Better feature discoverability</li>
+              <li><i>P3</i>Intuitive navigation</li>
+              <li><i>P4</i>Less visual complexity</li>
+              <li><i>P5</i>More approachable interactions</li>
+              <li><i>P6</i>Smarter use of limited space</li>
+            </ol>
+          </div>
+
+          <!-- B · screens + C · how they answer the priorities -->
+          <div class="am-stage-row am-stage-main">
+            <div class="am-stage-col">
+              <span class="am-step">B · Redesign screens</span>
+              <div class="am-phones">
+                <figure class="shot am-screen">
+                  <div class="am-phone">
+                    <div class="am-shot">
+                      <img src="../assets/augmap/mobile-trip.webp" width="620" height="1274" loading="lazy" alt="AugMap mobile Trip view: a map of a Maine road trip with three numbered stops along a route, and a bottom sheet with Trip, Explore and Chat tabs listing the day's stops" />
+                      <span class="mk" style="--x:50%;--y:53%">2</span>
+                      <span class="mk" style="--x:16%;--y:79%">3</span>
+                    </div>
+                  </div>
+                  <figcaption><b>Trip</b><span>The map and the plan share one screen.</span></figcaption>
+                </figure>
+                <figure class="shot am-screen">
+                  <div class="am-phone">
+                    <div class="am-shot">
+                      <img src="../assets/augmap/mobile-explore.jpg" width="894" height="1466" loading="lazy" alt="AugMap mobile Explore view: search along your route, category chips for food, outdoors, experiences and lodging, and nearby places with Add buttons" />
+                      <span class="mk" style="--x:94%;--y:16%">1</span>
+                      <span class="mk" style="--x:3%;--y:33%">4</span>
+                      <span class="mk" style="--x:96%;--y:50.5%">5</span>
+                    </div>
+                  </div>
+                  <figcaption><b>Explore</b><span>Find places along the route and add them.</span></figcaption>
+                </figure>
+              </div>
+            </div>
+
+            <div class="am-stage-col">
+              <span class="am-step">C · How the screens answer them</span>
+              <ol class="am-calls">
+                <li><i>1</i><div><b>Trip first, then Explore and Chat</b><p>Every feature has a visible tab, and the trip opens first.</p><span class="am-tags"><em>P2</em><em>P3</em></span></div></li>
+                <li><i>2</i><div><b>A bottom sheet over the map</b><p>The geography stays visible while the plan is in reach.</p><span class="am-tags"><em>P6</em></span></div></li>
+                <li><i>3</i><div><b>Numbered stops mirror the map pins</b><p>The list and the map read as one plan.</p><span class="am-tags"><em>P1</em></span></div></li>
+                <li><i>4</i><div><b>Color-coded categories</b><p>Food, outdoors, experiences and lodging match on the map and in lists.</p><span class="am-tags"><em>P4</em><em>P2</em></span></div></li>
+                <li><i>5</i><div><b>One-tap "Add" to the trip</b><p>Places go from browsing to the plan without leaving the screen.</p><span class="am-tags"><em>P5</em></span></div></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <p class="cs-caption">Mobile redesign screens. Numbers on the screens match the notes. Click a screen to enlarge.</p>
+      </div>
+    </section>
+
+    <!-- ============ 07 PLAN FIRST ============ -->
+    <section class="cs-sec am-hai" id="interaction">
+      <div class="wrap cs-grid">
+        <span class="cs-label">06 · Plan first</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">When people open the app, <span class="tone-2">their plan comes first.</span></h2>
+          <p>The original app opened on a full map, with the plan and most features tucked into menus. But once a trip exists, people mostly come back to check it. So the redesign opens on the <b>Trip view</b>: the map and the day's stops on one screen, with Explore and Chat a tap away.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <table class="cmp am-cmp reveal">
+          <thead><tr><th>When you open it</th><th class="c-chat">Original app</th><th class="c-plan">Redesign</th></tr></thead>
+          <tbody>
+            <tr><td>First screen</td><td class="c-chat">A full map</td><td class="c-plan">Your trip: map and stops together</td></tr>
+            <tr><td>Your plan</td><td class="c-chat">In a menu</td><td class="c-plan">Open by default</td></tr>
+            <tr><td>Other features</td><td class="c-chat">Tucked into menus</td><td class="c-plan">Trip, Explore and Chat tabs</td></tr>
+          </tbody>
+        </table>
+        <p class="cs-caption">What someone sees when they open AugMap, before and after. The redesign was handed off to the AugMap team as concepts.</p>
+      </div>
+    </section>
+
+        <!-- ============ HOW IT EVOLVED ============ -->
+    <section class="cs-sec" id="evolution">
+      <div class="wrap cs-grid">
+        <span class="cs-label">07 · How it evolved</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">From the existing app <span class="tone-2">to the redesign concepts.</span></h2>
+          <p>The redesign started from an evaluation of the live app and ended in mobile concepts I handed off to the AugMap team.</p>
+          <ol class="evo" style="--n:3">
+            <li class="evo-step text">
+              <span class="evo-stage">Start</span>
+              <h3>The existing app.</h3>
+              <p>It opened on a full map. The plan and most features sat in menus, so people couldn't find what it already did.</p>
+            </li>
+            <li class="evo-step text">
+              <span class="evo-stage">Key insight</span>
+              <h3>People come back to check the plan.</h3>
+              <p>Once a trip exists, reviewing and changing it is the main job, so the plan should be the first thing people see.</p>
+            </li>
+            <li class="evo-step">
+              <figure class="evo-shot"><img src="../assets/augmap/mobile-trip.webp" alt="AugMap mobile redesign, Trip view with the map and the day's stops" loading="lazy" /></figure>
+              <span class="evo-stage">Redesign</span>
+              <h3>Plan first, everything else a tap away.</h3>
+              <p>The Trip view opens first, with Explore and Chat as tabs and a bottom sheet that keeps the map visible.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW I USED AI ============ -->
+    <section class="cs-sec" id="ai-process">
+      <div class="wrap cs-grid">
+        <span class="cs-label">08 · AI in my process</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">How I used AI <span class="tone-2">along the way.</span></h2>
+          <p>Where AI sped up the work, and where my own judgment had to take over.</p>
+          <div class="aip-wrap">
+            <table class="aip">
+              <thead><tr><th>Stage</th><th>Tool</th><th>What I used it for</th><th>What I kept or changed</th></tr></thead>
+              <tbody>
+                <tr><td>Product testing</td><td>ChatGPT and Claude</td><td>Connecting each assistant to AugMap through MCP and using it end to end, the way a new user would.</td><td>Going through setup myself showed me where it assumed technical knowledge, which shaped the AI onboarding concepts.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 09 REFLECTION ============ -->
+    <section class="cs-sec cs-reflect">
+      <div class="wrap">
+        <span class="cs-label">09 · Reflection</span>
+        <blockquote class="cs-big-quote reveal">A powerful product still fails if people can't find what it does. <span class="tone-2">Making things findable was the design.</span></blockquote>
+        <p class="am-reflect reveal">AugMap is also where my research question started. When an AI hands you a plan, how do you know whether to trust it?</p>
+        <div class="cs-skills reveal">
+          <span>Human-AI interaction</span><span>Mobile UX</span><span>Product redesign</span><span>UX research</span><span>Stakeholder interviews</span><span>Competitive analysis</span><span>Product evaluation</span><span>Information architecture</span><span>Feature discoverability</span><span>Conversational UX</span><span>Interaction design</span><span>Prototyping</span><span>MCP</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEXT ============ -->
+    <section class="cs-next">
+      <div class="wrap">
+        <a class="next-card" href="hospital-quality-explorer.html">
+          <span class="cs-kicker">Next case study · 03</span>
+          <span class="next-name">Hospital Quality Explorer</span>
+          <span class="next-line">Public hospital data, side by side.</span>
+          <span class="next-go" aria-hidden="true">→</span>
+        </a>
+        <a class="sticker back back-bottom" href="../index.html#work">← Back to all work</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cs-footer">
+    <div class="wrap cs-footer-in">
+      <span>© 2026 Honey Virani</span>
+      <span class="cs-footer-links">
+        <a href="https://www.linkedin.com/in/honey-virani" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="mailto:virani.ho@northeastern.edu">virani.ho@northeastern.edu</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="../js/case.js?v=10"></script>
+</body>
+</html>

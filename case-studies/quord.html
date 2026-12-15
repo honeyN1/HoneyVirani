@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>QUORD™ by Kinovi · Case study · Honey Virani</title>
+  <meta name="description" content="QUORD™ by Kinovi: designing a credit-based scientific data exchange for collaborative GPCR research. An enterprise product design case study by Honey Virani." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Handjet:wght@100..900&family=Space+Mono:wght@400;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css?v=9" />
+  <link rel="stylesheet" href="../css/case.css?v=27" />
+  <link rel="stylesheet" href="../css/theme.css?v=22" />
+</head>
+<body class="case-page case-qd">
+
+  <header class="site-header">
+    <a href="../index.html" class="sticker logo" aria-label="Honey Virani — home">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      <span>HV</span>
+    </a>
+
+    <nav class="sticker nav" aria-label="Case study">
+      <span class="nav-indicator" aria-hidden="true"></span>
+      <a href="#overview">Overview</a>
+      <a href="#ecosystem">Users</a>
+      <a href="#contribute">Contribute</a>
+      <a href="#lumen">Lumen</a>
+            <a href="#evolution">Evolution</a>
+    </nav>
+
+    <a class="sticker back" href="../index.html#work">← All work</a>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="cs-hero" id="overview">
+      <div class="wrap">
+        <span class="cs-kicker reveal">Case study · 04 · Enterprise product · by Kinovi</span>
+        <h1 class="cs-title reveal" style="--rd:.05s">QUORD™</h1>
+        <p class="cs-tagline h-display reveal" style="--rd:.1s">Labs share research data.<br /><span class="tone-2">Credits keep it fair.</span></p>
+        <p class="cs-lede reveal" style="--rd:.15s">A data exchange where research organizations contribute GPCR datasets, earn credits for them, and spend those credits to access other labs' data.</p>
+
+        <dl class="cs-meta cs-meta-6 reveal" style="--rd:.2s">
+          <div><dt>Client</dt><dd>Kinovi</dd></div>
+          <div><dt>Product</dt><dd>QUORD™ Exchange</dd></div>
+          <div><dt>My role</dt><dd>Product designer</dd></div>
+          <div><dt>Industry</dt><dd>Biotech · Life sciences · AI</dd></div>
+          <div><dt>Focus</dt><dd>Enterprise UX, data exchange, interaction design</dd></div>
+          <div><dt>Tools</dt><dd>Figma</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ 02 CHALLENGE ============ -->
+    <section class="cs-sec">
+      <div class="wrap cs-grid">
+        <span class="cs-label">01 · Challenge</span>
+        <div class="cs-body reveal">
+          <p>Labs produce datasets other researchers could use, but there's rarely a fair way to share them. QUORD, built for Kinovi, is an exchange where teams earn <b>Lumen</b> credits when their GPCR data is verified, and spend them to access other teams' data.</p>
+          <blockquote class="cs-quote">Researchers had to see who owns the data, what it's worth <span class="tone-2">and where their credits went.</span></blockquote>
+          <p>Researchers needed to contribute, discover and manage access. Administrators needed to see verification requests and exchange activity. All in one product.</p>
+        </div>
+      </div>
+    </section>
+
+        <!-- ============ CONSTRAINTS & ASSUMPTIONS ============ -->
+    <section class="cs-sec" id="constraints">
+      <div class="wrap cs-grid">
+        <span class="cs-label">02 · Constraints</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">A new currency, <span class="tone-2">sensitive data and verification.</span></h2>
+          <p>QUORD asks researchers to trust a credit system they have never used, with data they care about.</p>
+          <div class="ca">
+            <div class="ca-col">
+              <h3>Constraints</h3>
+              <ul>
+                <li><b>Lumen is new to everyone</b><span>Nobody arrives knowing what a credit is worth.</span></li><li><b>Data has different sharing rules</b><span>Each dataset can be Open, Consortium or Private.</span></li><li><b>Verification takes time</b><span>Credits only arrive after a contribution is checked.</span></li><li><b>Kinovi set the scope</b><span>Requirements and brand came from Kinovi. My part was the product UI.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04 ECOSYSTEM ============ -->
+    <section class="cs-sec cs-ai" id="ecosystem">
+      <div class="wrap cs-grid">
+        <span class="cs-label">03 · Who uses it</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">Three kinds of users, <span class="tone-2">one exchange.</span></h2>
+          <p>Each user type carries different responsibilities, so the interface architecture is built around them.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="qd-eco reveal" aria-label="Product ecosystem diagram">
+          <div class="qd-eco-core"><b>QUORD™ Exchange</b><span>datasets · verification · Lumen</span></div>
+          <div class="qd-eco-roles">
+            <div class="qd-role">
+              <span class="qd-role-tag t-res">Researchers</span>
+              <ul><li>Contribute measurements</li><li>Discover &amp; access datasets</li><li>Manage their data</li><li>Earn &amp; spend Lumen</li></ul>
+            </div>
+            <div class="qd-role">
+              <span class="qd-role-tag t-org">Organization admins</span>
+              <ul><li>Invite members</li><li>Assign roles</li><li>Control access</li><li>Monitor activity</li></ul>
+            </div>
+            <div class="qd-role">
+              <span class="qd-role-tag t-ex">Exchange admins</span>
+              <ul><li>Verify datasets</li><li>Approve access requests</li><li>Review flagged transactions</li><li>Oversee exchange health</li></ul>
+            </div>
+          </div>
+        </div>
+        <p class="cs-caption">Conceptual information architecture, based on the designs.</p>
+      </div>
+    </section>
+
+    <!-- ============ 05 CONTRIBUTION FLOW ============ -->
+    <section class="cs-sec" id="contribute">
+      <div class="wrap cs-grid">
+        <span class="cs-label">04 · Contribution</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">More than <span class="tone-2">uploading a file.</span></h2>
+          <p>Researchers pick a target receptor, add measurement details, decide who can access the data and see what it's worth. I split this into clear sections that keep the scientific detail easy to follow.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <ol class="qd-journey reveal">
+          <li><i>1</i><b>Select target receptor</b></li>
+          <li><i>2</i><b>Upload measurement data</b></li>
+          <li><i>3</i><b>Configure measurement details</b></li>
+          <li><i>4</i><b>Define access</b></li>
+          <li><i>5</i><b>Review estimated Lumen</b></li>
+          <li><i>6</i><b>Confirm submission</b></li>
+          <li><i>7</i><b>Await verification</b></li>
+          <li><i>8</i><b>Receive Lumen</b></li>
+        </ol>
+
+        <div class="qd-split">
+          <figure class="shot qd-shot reveal">
+            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>my data · contribute</span></div>
+            <img src="../assets/quord/contribute.jpg" width="1516" height="1694" loading="lazy" alt="Contribute kinetic data form: 01 Dataset with target receptor and file upload, 02 Measurement details with derived parameters, 03 Access with Open, Consortium and Private options, and an Estimated Lumen panel showing 8,600 L with a Submit for verification button" />
+          </figure>
+          <ul class="qd-notes reveal" style="--rd:.1s">
+            <li><span>01</span><div><b>Dataset</b><p>Pick the target receptor and upload measurement data, or connect a data source.</p></div></li>
+            <li><span>02</span><div><b>Measurement details</b><p>Enter and review scientific parameters. Derived values are labeled so people know what they don't need to type.</p></div></li>
+            <li><span>03</span><div><b>Access</b><p>Choose Open, Consortium or Private, each with a one-line explanation.</p></div></li>
+            <li><span class="n-gold">L</span><div><b>Estimated Lumen</b><p>A sticky summary shows the estimated value, updating as details change, before anything is submitted.</p></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 06 LUMEN ============ -->
+    <section class="cs-sec cs-ai" id="lumen">
+      <div class="wrap cs-grid">
+        <span class="cs-label">05 · The Lumen economy</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">Lumen is new to everyone. <span class="tone-2">So it's always on screen.</span></h2>
+          <p>The interface separates earned, spent and pending credits, shows every transaction, and previews credits while people contribute, so they know what their data is worth before they submit it.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="qd-lumen">
+          <figure class="shot qd-shot qd-lumen-shot reveal">
+            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>lumen · balance &amp; transactions</span></div>
+            <img src="../assets/quord/lumen.jpg" width="416" height="664" loading="lazy" alt="Lumen balance panel: current balance 34,900 L, up 12% versus 30 days ago; earned, spent and pending totals; and a transaction list with mint and access entries" />
+          </figure>
+          <div class="qd-lumen-side reveal" style="--rd:.1s">
+            <span class="am-step">Three states, never mixed</span>
+            <div class="qd-states">
+              <div class="qd-state s-est"><b>Estimated</b><span>While contributing</span><p>A preview that changes with the details. Not a promise.</p></div>
+              <i class="qd-arrow" aria-hidden="true">→</i>
+              <div class="qd-state s-pen"><b>Pending</b><span>After submission</span><p>Awaiting verification. Shown in gold.</p></div>
+              <i class="qd-arrow" aria-hidden="true">→</i>
+              <div class="qd-state s-con"><b>Confirmed</b><span>After verification</span><p>Issued as a mint transaction in the ledger.</p></div>
+            </div>
+            <ul class="qd-lumen-points">
+              <li><b>Balance everywhere.</b> The Lumen balance sits in the top bar of every screen.</li>
+              <li><b>Every movement is a record.</b> Mint and access transactions carry an ID and a signed amount.</li>
+              <li><b>One color for value.</b> Gold always means Lumen, so values are recognizable at a glance.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 08 TRUST ============ -->
+    <section class="cs-sec">
+      <div class="wrap cs-grid">
+        <span class="cs-label">06 · Trust &amp; verification</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">Submitted <span class="tone-2">is not the same as approved.</span></h2>
+          <p>Before submitting, researchers review the dataset, access and estimated Lumen. After, the interface confirms receipt and explains that credits follow verification.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="shots shots-pair qd-dialogs">
+          <figure class="shot qd-shot reveal">
+            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>contribute · confirm</span></div>
+            <img src="../assets/quord/confirm.jpg" width="1096" height="722" loading="lazy" alt="Submit contribution dialog: the dataset file name, access level and estimated Lumen, with Go back and Submit contribution buttons" />
+            <figcaption><b>Before:</b> review the dataset, access and value. A clear way back.</figcaption>
+          </figure>
+          <figure class="shot qd-shot reveal" style="--rd:.1s">
+            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>contribute · submitted</span></div>
+            <img src="../assets/quord/submitted.jpg" width="846" height="754" loading="lazy" alt="Submitted dialog: record ID, status Pending verification, estimated Lumen, a note that Lumen is issued after verification, and buttons to contribute another dataset or view the contribution" />
+            <figcaption><b>After:</b> a record ID, a pending status, and what happens next.</figcaption>
+          </figure>
+        </div>
+        <figure class="shot qd-shot reveal" style="margin-top:24px">
+          <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>exchange · my data</span></div>
+          <img src="../assets/quord/my-data.jpg" width="1422" height="944" loading="lazy" alt="My data: counts of contributed, accessed, pending review and requires action, and a table of contributed records with target, measurement, access, status and Lumen earned" />
+          <figcaption>My Data follows each record through its lifecycle: pending review, verified, Lumen earned.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+        <!-- ============ HOW IT EVOLVED ============ -->
+    <section class="cs-sec" id="evolution">
+      <div class="wrap cs-grid">
+        <span class="cs-label">07 · How it evolved</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">From an exchange map <span class="tone-2">to the full product.</span></h2>
+          <p>The design started by mapping both sides of the exchange, then turned into contribution and discovery flows in Figma.</p>
+          <ol class="evo" style="--n:4">
+            <li class="evo-step text">
+              <span class="evo-stage">Start</span>
+              <h3>A map of both sides of the exchange.</h3>
+              <p>From a team sharing its work to another team finding the data it needs.</p>
+            </li>
+            <li class="evo-step text">
+              <span class="evo-stage">Key insight</span>
+              <h3>Submitting and earning are separate moments.</h3>
+              <p>Verification connects the two, so the interface needed a pending state between them.</p>
+            </li>
+            <li class="evo-step">
+              <figure class="evo-shot fit dark"><img src="../assets/quord/lumen-estimate.jpg" alt="Estimated Lumen panel: 8,600 L, with target, measurement, access and DOS multiplier listed above the Submit for verification button" loading="lazy" /></figure>
+              <span class="evo-stage">Iteration</span>
+              <h3>A live Lumen estimate.</h3>
+              <p>Reviewing the form, I noticed contributors couldn't tell what a dataset was worth until after verification. So I added an estimate that updates as they fill it in.</p>
+            </li>
+            <li class="evo-step">
+              <figure class="evo-shot"><img src="../assets/quord/contribute.jpg" alt="QUORD contribution screen" loading="lazy" /></figure>
+              <span class="evo-stage">Final design</span>
+              <h3>The contribution flow.</h3>
+              <p>Dataset, measurement details and access, with a live Lumen estimate.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW I USED AI ============ -->
+    <section class="cs-sec" id="ai-process">
+      <div class="wrap cs-grid">
+        <span class="cs-label">08 · AI in my process</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">How I used AI <span class="tone-2">along the way.</span></h2>
+          <p>Where AI sped up the work, and where my own judgment had to take over.</p>
+          <div class="aip-wrap">
+            <table class="aip">
+              <thead><tr><th>Stage</th><th>Tool</th><th>What I used it for</th><th>What I kept or changed</th></tr></thead>
+              <tbody>
+                <tr><td>Research &amp; synthesis</td><td>Claude</td><td>Making sense of GPCR data sharing and Kinovi's requirements.</td><td>I used it as a starting point and made the design calls myself.</td></tr><tr><td>Structure &amp; flows</td><td>Claude</td><td>Working through the roles and the steps in contributing and discovering data.</td><td>I turned that into the contribution and discovery flows I designed in Figma.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 12 REFLECTION ============ -->
+    <section class="cs-sec cs-reflect">
+      <div class="wrap">
+        <span class="cs-label">09 · Reflection</span>
+        <blockquote class="cs-big-quote reveal">The trickiest screen was the estimate. <span class="tone-2">A credit value shown before verification can read like a promise, so it needed its own state.</span></blockquote>
+        <p class="am-reflect reveal">This work is Figma design. How researchers react to estimated credits once real data is on the line is still an open question.</p>
+        <div class="cs-skills reveal">
+          <span>Enterprise product design</span><span>B2B SaaS</span><span>Systems thinking</span><span>Scientific UX</span><span>Information architecture</span><span>Interaction design</span><span>Transactional UX</span><span>Access control design</span><span>Dashboard design</span><span>Complex forms</span><span>Data visualization</span><span>Design systems</span><span>Figma</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEXT ============ -->
+    <section class="cs-next">
+      <div class="wrap">
+        <a class="next-card" href="ayryx.html">
+          <span class="cs-kicker">Next case study · 05</span>
+          <span class="next-name">AYRYX</span>
+          <span class="next-line">A new website for an aviation intelligence startup</span>
+          <span class="next-go" aria-hidden="true">→</span>
+        </a>
+        <a class="sticker back back-bottom" href="../index.html#work">← Back to all work</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cs-footer">
+    <div class="wrap cs-footer-in">
+      <span>© 2026 Honey Virani</span>
+      <span class="cs-footer-links">
+        <a href="https://www.linkedin.com/in/honey-virani" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="mailto:virani.ho@northeastern.edu">virani.ho@northeastern.edu</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="../js/case.js?v=10"></script>
+</body>
+</html>

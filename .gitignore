@@ -1,0 +1,7 @@
+# Private working notes, kept off GitHub
+content/
+ANALYSIS.md
+.claude/
+
+# macOS
+.DS_Store
