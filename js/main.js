@@ -385,6 +385,33 @@
 })();
 
 /* =========================================================
+   6 · Work: filter by role path
+   ========================================================= */
+(() => {
+  const paths = document.querySelector('.path-grid');
+  const items = document.querySelectorAll('.cases > li');
+  if (!paths || !items.length) return;
+
+  const apply = (path) => {
+    paths.querySelectorAll('[data-path]').forEach((btn) => {
+      const on = btn.dataset.path === path;
+      btn.classList.toggle('on', on);
+      btn.setAttribute('aria-pressed', String(on));
+    });
+    items.forEach((li) => {
+      const tags = (li.querySelector('.case')?.dataset.path || '').split(/\s+/).filter(Boolean);
+      li.hidden = path !== 'all' && !tags.includes(path);
+    });
+  };
+
+  paths.addEventListener('click', (e) => {
+    const btn = e.target.closest('[data-path]');
+    if (!btn) return;
+    apply(btn.dataset.path);
+  });
+})();
+
+/* =========================================================
    6 · Work: hover preview that follows the cursor
    ========================================================= */
 (() => {

@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Handjet:wght@100..900&family=Space+Mono:wght@400;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/styles.css?v=9" />
-  <link rel="stylesheet" href="../css/case.css?v=27" />
-  <link rel="stylesheet" href="../css/theme.css?v=22" />
+  <link rel="stylesheet" href="../css/case.css?v=28" />
+  <link rel="stylesheet" href="../css/theme.css?v=26" />
   <link rel="stylesheet" href="../css/case-journey.css?v=8" />
 </head>
 <body class="case-page case-augmap">
@@ -55,7 +55,7 @@
           <div><dt>Industry</dt><dd>AI · Geospatial</dd></div>
           <div><dt>Focus</dt><dd>Human-AI interaction, mobile UX</dd></div>
           <div><dt>Tools</dt><dd>Figma</dd></div>
-          <div><dt>Type</dt><dd>Existing product redesign</dd></div>
+          <div><dt>Type</dt><dd>Existing product redesign · concepts handed off</dd></div>
         </dl>
       </div>
         </div>
@@ -71,6 +71,12 @@
           <h2 class="visually-hidden">The challenge</h2>
           <p>AugMap links AI assistants to interactive maps through the <b>Model Context Protocol (MCP)</b>, turning plain-language requests into maps for exploring places and planning trips.</p>
           <blockquote class="cs-quote">People couldn't find what AugMap already did, <span class="tone-2">and setup assumed they knew MCP.</span></blockquote>
+          <dl class="cs-goal">
+            <dt>What success looked like</dt>
+            <dd>A nontechnical person can connect an assistant without learning MCP, find what the product already does, and see their plan first.
+              <span class="note">Design criterion from stakeholder discussions and a hands-on evaluation of the live product. Not a participant study.</span>
+            </dd>
+          </dl>
         </div>
       </div>
       <div class="wrap">
@@ -106,7 +112,7 @@
         <span class="cs-label">03 · Research</span>
         <div class="cs-body reveal">
           <h2 class="h-display">How people find features <span class="tone-2">and use what the AI returns.</span></h2>
-          <p>Mobile got the closest look.</p>
+          <p>Mobile got the closest look. This was stakeholder discussion, a hands-on evaluation of the live product, and competitive research — not a recruited usability study.</p>
         </div>
       </div>
       <div class="wrap">
@@ -277,14 +283,11 @@
       <div class="wrap cs-grid">
         <span class="cs-label">08 · AI in my process</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">How I used AI <span class="tone-2">along the way.</span></h2>
-          <div class="aip-wrap">
-            <table class="aip">
-              <thead><tr><th>Stage</th><th>Tool</th><th>Used for</th><th>What it changed</th></tr></thead>
-              <tbody>
-                <tr><td>Product testing</td><td>ChatGPT and Claude</td><td>Connecting each to AugMap through MCP and testing it like a new user.</td><td>Showed where setup assumed technical knowledge, which shaped the onboarding concepts.</td></tr>
-              </tbody>
-            </table>
+          <h2 class="h-display">I tested the product <span class="tone-2">the way a new user would.</span></h2>
+          <p>I connected ChatGPT and Claude to AugMap over MCP and tried to complete real tasks. Setup assumed people already knew what a protocol was. That evaluation, not an LLM summary of interviews, is what shaped the onboarding concepts.</p>
+          <div class="cs-judge">
+            <b>What's next on this case</b>
+            <p>A working route-planning prototype with agent actions, approval, error recovery, and a small participant test. The current work is a concept handoff, not that demo.</p>
           </div>
         </div>
       </div>

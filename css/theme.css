@@ -464,6 +464,12 @@ div.sec-lede p + p { margin-top: 12px; }
 /* project cards: tech line */
 .cases .case-stack { font: 500 12.5px/1.4 var(--mono); color: #555863; padding-right: 44px; text-align: left; }
 
+.path { border-color: rgba(43, 92, 240, .14); box-shadow: var(--soft); }
+.path.on { background: var(--sky); border-color: var(--blue); }
+.path-kicker { color: #1a3cb8; }
+.wf { background: #fff; border: 1px solid rgba(43, 92, 240, .14); }
+.wf-next { color: #1a3cb8; }
+
 /* experience & education */
 .xp { padding: 120px 0; background: var(--paper); }
 .xp-resume { height: 44px; padding: 0 20px; margin-top: 16px; font-weight: 600; font-size: 15px; }

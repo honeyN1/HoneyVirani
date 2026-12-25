@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Handjet:wght@100..900&family=Space+Mono:wght@400;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/styles.css?v=9" />
-  <link rel="stylesheet" href="../css/case.css?v=27" />
-  <link rel="stylesheet" href="../css/theme.css?v=22" />
+  <link rel="stylesheet" href="../css/case.css?v=28" />
+  <link rel="stylesheet" href="../css/theme.css?v=26" />
   <link rel="stylesheet" href="../css/case-journey.css?v=8" />
 </head>
 <body class="case-page">
@@ -56,7 +56,7 @@
 
         <dl class="cs-meta reveal" style="--rd:.2s">
           <div><dt>Client</dt><dd>CAM Cultural</dd></div>
-          <div><dt>My role</dt><dd>Project manager, UI/UX designer &amp; front-end developer</dd></div>
+          <div><dt>My role</dt><dd>PM, UI/UX and front end. Gemini tagging was a team feature.</dd></div>
           <div><dt>Industry</dt><dd>Nonprofit · AI · Community tech</dd></div>
           <div><dt>Type</dt><dd>Zero-to-one product</dd></div>
           <div><dt>Status</dt><dd><span class="status-pill"><i></i>Final testing</span></dd></div>
@@ -84,6 +84,12 @@
         <div class="cs-body reveal">
           <h2 class="h-display">One home for Maine's <span class="tone-2">scattered events.</span></h2>
           <p>Maine's cultural events were spread across many sites. CAM Cultural, a local arts nonprofit, wanted one place for them, plus a way to see how people engage.</p>
+          <dl class="cs-goal">
+            <dt>What success looked like</dt>
+            <dd>Residents can find a relevant local event from one site. CAM can see engagement and export a report without calling a developer after handover.
+              <span class="note">Design criterion from founder meetings, not a measured KPI. The product is in final testing.</span>
+            </dd>
+          </dl>
           <ol class="g-cons" aria-label="Constraints">
             <li><b>No tech team after handover</b><span>The team already knew Squarespace, so we built on it.</span></li>
             <li><b>Messy event listings</b><span>Many sources and formats, so categorizing had to be automated.</span></li>
@@ -120,6 +126,20 @@
         </div>
       </div>
       <div class="wrap">
+        <div class="blueprint reveal" aria-label="Service blueprint for residents and organizers">
+          <span class="bp-h"></span>
+          <span class="bp-h">Residents</span>
+          <span class="bp-h">Organizers &amp; CAM</span>
+          <span class="bp-lane">Frontstage</span>
+          <div class="bp-cell"><b>Find events</b><span>Search, filter, open an event card.</span></div>
+          <div class="bp-cell"><b>Read the dashboard</b><span>Event insights or platform engagement, then download CSV or PDF.</span></div>
+          <span class="bp-lane">Backstage</span>
+          <div class="bp-cell"><b>Squarespace + custom front end</b><span>I designed and built the event cards and filters.</span></div>
+          <div class="bp-cell"><b>Gemini tagging, team-built</b><span>Listings from many sources get a category so rows and filters fill.</span></div>
+          <span class="bp-lane">Exceptions</span>
+          <div class="bp-cell"><b>Messy listings</b><span>Formats vary. Tags still need a review path as volume grows.</span></div>
+          <div class="bp-cell"><b>No tech team after handover</b><span>CAM already knew Squarespace, so we stayed on it.</span></div>
+        </div>
         <div class="gf reveal" role="group" aria-label="GO207 user flow">
           <div class="gf-home"><span>Home page</span></div>
           <div class="gf-lanes">
@@ -336,16 +356,15 @@
       <div class="wrap cs-grid">
         <span class="cs-label">09 · AI in my process</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">How I used AI <span class="tone-2">along the way.</span></h2>
-          <div class="aip-wrap">
-            <table class="aip">
-              <thead><tr><th>Stage</th><th>Tool</th><th>What I used it for</th><th>What I kept or changed</th></tr></thead>
-              <tbody>
-                <tr><td>Branding</td><td>ChatGPT</td><td>Trying filled, solid and outline versions of my logo.</td><td>Kept the coral-and-navy wordmark with teal hands.</td></tr><tr><td>Research &amp; synthesis</td><td>Claude</td><td>Organizing notes from founder meetings.</td><td>I drew out the three priorities and refined them with the founder.</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <p class="cs-caption">The Gemini event tagging was a team feature. This table covers my own process.</p>
+          <h2 class="h-display">Where I used AI, <span class="tone-2">and where I didn't hand it judgment.</span></h2>
+          <p class="cs-mine">I led UX and the front end. The Gemini event-tagging pipeline is a <b>team feature</b>. Claude helped me organize founder notes; I drew the three priorities and checked them with the founder.</p>
+          <ol class="pipe" aria-label="Event tagging pipeline">
+            <li><b>Many listings</b><span>Sources and formats vary.</span></li>
+            <li><b>Gemini tags</b><span>Team-built classification into categories.</span></li>
+            <li><b>Site uses the tags</b><span>Homepage rows, filters, dashboard cuts.</span></li>
+            <li><b>Still open</b><span>Tag accuracy as listings grow, and a review path for mistakes.</span></li>
+          </ol>
+          <p class="cs-caption">I don't have a published misclassification example yet. The open question is already in the outcome: will the tags hold up?</p>
         </div>
       </div>
     </section>

@@ -937,3 +937,70 @@
 /* Text-only evolution steps (no image on file) */
 .evo-step.text { padding: 20px; border-radius: 14px; background: var(--paper, #f6f7fb); align-self: start; }
 .evo-step.text + .evo-step::before, .evo-step.text::before { top: 30px; }
+
+.cs-goal {
+  margin-top: 22px;
+  padding: 16px 18px;
+  border-radius: 14px;
+  background: var(--paper, #f6f7fb);
+}
+.cs-goal dt { font: 600 11px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--blue, var(--brand)); margin: 0 0 6px; }
+.cs-goal dd { margin: 0; font-size: 15.5px; font-weight: 600; line-height: 1.45; }
+.cs-goal .note { display: block; margin-top: 6px; font-size: 13.5px; font-weight: 500; color: var(--muted); }
+
+.cs-mine {
+  margin-top: 16px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.cs-mine b { font-weight: 650; }
+
+.blueprint {
+  display: grid;
+  grid-template-columns: 120px 1fr 1fr;
+  gap: 10px;
+  margin-top: 28px;
+  padding: 16px;
+  border-radius: 16px;
+  background: var(--paper, #f6f7fb);
+  font-size: 14px;
+  line-height: 1.4;
+}
+.blueprint .bp-h { font: 600 11px/1.3 var(--mono); letter-spacing: .04em; text-transform: uppercase; color: var(--blue, var(--brand)); }
+.blueprint .bp-lane {
+  display: flex; align-items: center;
+  font-weight: 700; font-size: 13px;
+}
+.blueprint .bp-cell {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: #fff;
+}
+.blueprint .bp-cell b { display: block; margin-bottom: 4px; }
+.blueprint .bp-cell span { color: var(--muted); }
+
+.pipe { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 24px; padding: 0; list-style: none; }
+.pipe li { position: relative; padding: 14px; border-radius: 12px; background: var(--paper, #f6f7fb); }
+.pipe li + li::before { content: "→"; position: absolute; left: -12px; top: 16px; color: var(--blue, var(--brand)); }
+.pipe b { display: block; font-size: 14px; margin-bottom: 4px; }
+.pipe span { font-size: 13.5px; color: var(--muted); line-height: 1.4; }
+
+.cs-judge {
+  margin-top: 20px;
+  padding: 16px 18px;
+  border-left: 3px solid var(--blue, var(--brand));
+  background: var(--paper, #f6f7fb);
+  border-radius: 0 12px 12px 0;
+}
+.cs-judge b { display: block; margin-bottom: 4px; }
+.cs-judge p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--muted); }
+
+@media (max-width: 760px) {
+  .blueprint { grid-template-columns: 1fr; }
+  .blueprint .bp-h:nth-child(n+2) { display: none; }
+  .pipe { grid-template-columns: 1fr 1fr; }
+  .pipe li + li::before { display: none; }
+}
+@media (max-width: 600px) {
+  .pipe { grid-template-columns: 1fr; }
+}

@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Handjet:wght@100..900&family=Space+Mono:wght@400;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/styles.css?v=9" />
-  <link rel="stylesheet" href="../css/case.css?v=27" />
-  <link rel="stylesheet" href="../css/theme.css?v=22" />
+  <link rel="stylesheet" href="../css/case.css?v=28" />
+  <link rel="stylesheet" href="../css/theme.css?v=26" />
   <link rel="stylesheet" href="../css/case-journey.css?v=8" />
 </head>
 <body class="case-page case-hq">
@@ -71,6 +71,12 @@
           <p>Hospitals report how they perform, but the data is <b>hard to read</b>.</p>
           <blockquote class="cs-quote">The data exists. <span class="tone-2">The comparison doesn't.</span></blockquote>
           <p>The goal: easier to explore, <b>without losing depth</b>.</p>
+          <dl class="cs-goal">
+            <dt>What success looked like</dt>
+            <dd>A researcher can compare U.S. hospitals on public quality measures, with names that actually match, without an AI search box inventing answers the CMS data can't support.
+              <span class="note">Class project, delivered. The walkthrough video is the working application.</span>
+            </dd>
+          </dl>
         </div>
       </div>
       <div class="wrap">
@@ -217,7 +223,7 @@
               <figure class="evo-shot"><img src="../assets/hqe/built-search.jpg" alt="Built app: Find Your Hospital with a name or city search, a State field and a Search Hospitals button above four hospital cards" loading="lazy" /></figure>
               <span class="evo-stage">Iteration</span>
               <h3>The AI search box came out.</h3>
-              <p>The CMS data couldn't support the "Ask" box, so the build searches by name, city and state.</p>
+              <p>The CMS data couldn't support the "Ask" box, so the build searches by name, city and state. That was a judgment call, not a missing feature.</p>
             </li>
             <li class="evo-step">
               <figure class="evo-shot"><img src="../assets/hqe/discovery-map.jpg" alt="Built app: map view with hospital pins and facility type filters" loading="lazy" /></figure>
@@ -240,14 +246,11 @@
       <div class="wrap cs-grid">
         <span class="cs-label">07 · AI in my process</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">How I used AI <span class="tone-2">along the way.</span></h2>
-          <div class="aip-wrap">
-            <table class="aip">
-              <thead><tr><th>Stage</th><th>Tool</th><th>What I used it for</th><th>What I kept or changed</th></tr></thead>
-              <tbody>
-                <tr><td>Build</td><td>Cursor</td><td>Front-end parts, like the map view.</td><td>Worked from my Figma designs; reviewed its code.</td></tr>
-              </tbody>
-            </table>
+          <h2 class="h-display">A coding agent wrote drafts. <span class="tone-2">I rejected the AI in the product.</span></h2>
+          <p>I used Cursor for front-end parts, including the map view, always from my Figma. I reviewed its code before it shipped. The more important call: an "Ask" search box looked like an AI feature until I checked the data. CMS naming was too inconsistent to trust a generated query, so the built app searches by name, city and state.</p>
+          <div class="cs-judge">
+            <b>Judgment</b>
+            <p>Using AI in the editor is not the same as putting AI in front of researchers. If the data can't support the answer, the feature comes out.</p>
           </div>
         </div>
       </div>

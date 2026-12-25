@@ -8,8 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Handjet:wght@100..900&family=Space+Mono:wght@400;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=12" />
-  <link rel="stylesheet" href="css/theme.css?v=25" />
+  <link rel="stylesheet" href="css/styles.css?v=13" />
+  <link rel="stylesheet" href="css/theme.css?v=26" />
 </head>
 <body>
 
@@ -26,6 +26,7 @@
       <span class="nav-indicator" aria-hidden="true"></span>
       <a href="#work">Work</a>
       <a href="#research">Approach</a>
+      <a href="#ai">AI</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -135,11 +136,34 @@
       <div class="wrap">
         <div class="sec-head">
           <h2 class="h-display reveal">Selected <span class="tone-2">work.</span></h2>
-          <p class="sec-lede reveal" style="--rd:.1s">Five case studies across AI, healthcare, science, aviation and community tech. Most of them I also helped build.</p>
+          <p class="sec-lede reveal" style="--rd:.1s">Five case studies across AI, healthcare, science, aviation and community tech. Pick a path, or read them all.</p>
+        </div>
+
+        <div class="path-grid" role="group" aria-label="Filter work by role">
+          <button type="button" class="path on" data-path="all" aria-pressed="true">
+            <span class="path-kicker">All</span>
+            <b>Selected work</b>
+            <p>Every case study on the site.</p>
+          </button>
+          <button type="button" class="path" data-path="product" aria-pressed="false">
+            <span class="path-kicker">Product / UI/UX</span>
+            <b>Need to interface</b>
+            <p>Problem, alternatives, polished UI, and handoff.</p>
+          </button>
+          <button type="button" class="path" data-path="engineering" aria-pressed="false">
+            <span class="path-kicker">UX Engineering</span>
+            <b>Design into code</b>
+            <p>Interactive software I designed and helped build.</p>
+          </button>
+          <button type="button" class="path" data-path="research" aria-pressed="false">
+            <span class="path-kicker">UX Research / HCI</span>
+            <b>Evidence before pixels</b>
+            <p>Evaluation, interviews, and decisions they changed.</p>
+          </button>
         </div>
 
         <ol class="cases">
-          <li><a class="case reveal" href="case-studies/go207.html" data-c="#b8f04a" data-fg="#141414" data-name="GO207" data-line="Discover local. Connect through culture." data-stack="Squarespace · custom front end · AI classification" style="--rd:0.05s">
+          <li><a class="case reveal" href="case-studies/go207.html" data-path="product engineering research" data-c="#b8f04a" data-fg="#141414" data-name="GO207" data-line="Discover local. Connect through culture." data-stack="Squarespace · custom front end · AI classification" style="--rd:0.05s">
             <span class="case-img"><img src="assets/go207/cover.jpg?v=3" width="1600" height="1000" alt="GO207 homepage with the clapping-hands wordmark, and an event card" loading="lazy" /></span>
             <span class="case-num">01</span>
             <span class="case-name">GO207</span>
@@ -148,7 +172,7 @@
             <span class="case-stack">Squarespace · custom front end · AI tags</span>
             <span class="case-go" aria-hidden="true">↗</span>
           </a></li>
-          <li><a class="case reveal" href="case-studies/augmap.html" data-c="#1f3dff" data-fg="#fff" data-name="AugMap" data-line="Geospatial AI that talks to LLMs over MCP" data-stack="Human-AI interaction · MCP" style="--rd:0.10s">
+          <li><a class="case reveal" href="case-studies/augmap.html" data-path="product research" data-c="#1f3dff" data-fg="#fff" data-name="AugMap" data-line="Geospatial AI that talks to LLMs over MCP" data-stack="Human-AI interaction · MCP" style="--rd:0.10s">
             <span class="case-img"><img src="assets/augmap/cover.jpg?v=3" width="1600" height="1000" alt="AugMap redesign: the Trip view with a road trip across Maine, and the Explore view with places to add along the route" loading="lazy" /></span>
             <span class="case-num">02</span>
             <span class="case-name">AugMap</span>
@@ -157,7 +181,7 @@
             <span class="case-stack">Figma · tested over MCP in ChatGPT &amp; Claude</span>
             <span class="case-go" aria-hidden="true">↗</span>
           </a></li>
-          <li><a class="case reveal" href="case-studies/hospital-quality-explorer.html" data-c="#ff4fa3" data-fg="#fff" data-name="Hospital Quality Explorer" data-line="Public healthcare data, made explorable" data-stack="Figma · D3.js · Django · Flask" style="--rd:0.15s">
+          <li><a class="case reveal" href="case-studies/hospital-quality-explorer.html" data-path="product engineering" data-c="#ff4fa3" data-fg="#fff" data-name="Hospital Quality Explorer" data-line="Public healthcare data, made explorable" data-stack="Figma · D3.js · Django · Flask" style="--rd:0.15s">
             <span class="case-img"><img src="assets/hqe/cover.jpg?v=3" width="1600" height="1000" alt="Hospital Quality Explorer clinical dashboard, and hospital search in card view" loading="lazy" /></span>
             <span class="case-num">03</span>
             <span class="case-name">Hospital Quality Explorer</span>
@@ -166,7 +190,7 @@
             <span class="case-stack">Figma · D3.js · Django · Flask</span>
             <span class="case-go" aria-hidden="true">↗</span>
           </a></li>
-          <li><a class="case reveal" href="case-studies/quord.html" data-c="#7b5cff" data-fg="#fff" data-name="QUORD™" data-line="A credit-based scientific data exchange for collaborative GPCR research" data-stack="Enterprise product · Scientific UX · Systems design" style="--rd:0.20s">
+          <li><a class="case reveal" href="case-studies/quord.html" data-path="product" data-c="#7b5cff" data-fg="#fff" data-name="QUORD™" data-line="A credit-based scientific data exchange for collaborative GPCR research" data-stack="Enterprise product · Scientific UX · Systems design" style="--rd:0.20s">
             <span class="case-img"><img src="assets/quord/cover.jpg?v=3" width="1600" height="1000" alt="QUORD overview dashboard with Lumen balance, and the Lumen transactions panel" loading="lazy" /></span>
             <span class="case-num">04</span>
             <span class="case-name">QUORD™ <span class="tone-2">by Kinovi</span></span>
@@ -175,7 +199,7 @@
             <span class="case-stack">Figma</span>
             <span class="case-go" aria-hidden="true">↗</span>
           </a></li>
-          <li><a class="case reveal" href="case-studies/ayryx.html" data-c="#8fd3ff" data-fg="#141414" data-name="AYRYX" data-line="A new website for an aviation intelligence startup" data-stack="Information architecture · 3D web · Motion · Work in progress" style="--rd:0.25s">
+          <li><a class="case reveal" href="case-studies/ayryx.html" data-path="product engineering" data-c="#8fd3ff" data-fg="#141414" data-name="AYRYX" data-line="A new website for an aviation intelligence startup" data-stack="Information architecture · 3D web · Motion · Work in progress" style="--rd:0.25s">
             <span class="case-img"><img src="assets/ayryx/cover.jpg?v=3" width="1600" height="1000" alt="AYRYX homepage hero with a 3D A320, and the pilot report scene" loading="lazy" /></span>
             <span class="case-num">05</span>
             <span class="case-name">AYRYX</span>
@@ -184,7 +208,7 @@
             <span class="case-stack">Three.js · GSAP</span>
             <span class="case-go" aria-hidden="true">↗</span>
           </a></li>
-          <li><a class="case case-more reveal" href="mailto:virani.ho@northeastern.edu?subject=Portfolio%20sneak%20peek" style="--rd:0.30s">
+          <li><a class="case case-more reveal" href="mailto:virani.ho@northeastern.edu?subject=Portfolio%20sneak%20peek" data-path="" style="--rd:0.30s">
             <span class="case-img case-more-art" aria-hidden="true"><b>Coming</b><span>soon</span></span>
             <span class="case-num">06</span>
             <span class="case-name">More work</span>
@@ -309,15 +333,53 @@
       </div>
     </section>
 
-    <!-- ============ 5 · SKILLS & AI ============ -->
-    <section class="skills" id="skills">
+    <!-- ============ 5 · AI & AGENTIC WORKFLOWS ============ -->
+    <section class="skills" id="ai">
       <div class="wrap">
         <div class="sec-head">
-          <h2 class="h-display reveal">I build with AI every day.<br /><span class="tone-2">I still wonder when to trust it.</span></h2>
-          <p class="sec-lede reveal" style="--rd:.1s">I design AI products like AugMap, build with AI tools every day, and help Maine founders adopt AI at the Roux Institute. The part I want to research next sits in between: when should people trust what the machine says?</p>
+          <h2 class="h-display reveal">I use agents to go faster.<br /><span class="tone-2">I keep the judgment.</span></h2>
+          <p class="sec-lede reveal" style="--rd:.1s">Three workflows I actually run. Each one has a human approval step. The prototypes below are in progress, not invented results.</p>
         </div>
 
-        <!-- showcase 2×2 -->
+        <div class="wf-grid">
+          <article class="wf reveal">
+            <span class="sticker wf-tag">A · Design to code</span>
+            <h3>A coding agent, on a plan I approve.</h3>
+            <ol class="wf-steps">
+              <li><b>Context</b> Brief, Figma, constraints.</li>
+              <li><b>Plan</b> I revise before it edits.</li>
+              <li><b>Build</b> It implements. I review the diff.</li>
+              <li><b>Decide</b> I keep, change, or throw it out.</li>
+            </ol>
+            <p class="wf-proof">On Hospital Quality Explorer I used Cursor against my Figma. On Admagic I designed components and wrote the React that shipped them. When CMS data couldn't support an AI search box, I took it out.</p>
+            <p class="wf-next">Next: one screen with automated checks and a failed test I then fixed.</p>
+          </article>
+          <article class="wf reveal" style="--rd:.08s">
+            <span class="sticker wf-tag">B · Research</span>
+            <h3>AI can sort notes. It doesn't get to invent evidence.</h3>
+            <ol class="wf-steps">
+              <li><b>Collect</b> Consented notes, not quotes I made up.</li>
+              <li><b>Label</b> I code a sample first.</li>
+              <li><b>Compare</b> AI labels the rest. I check disagreements.</li>
+              <li><b>Decide</b> Severity and design changes stay with me.</li>
+            </ol>
+            <p class="wf-proof">GO207 priorities came from founder meetings I organized, then refined with the founder. AugMap onboarding came from testing the live product through MCP like a new user. CreArt: five staff tried the build before handoff.</p>
+            <p class="wf-next">Next: a small study with a codebook, human vs AI labels, and one rejected inference.</p>
+          </article>
+          <article class="wf reveal" style="--rd:.16s">
+            <span class="sticker wf-tag">C · Agent in the product</span>
+            <h3>People should see the plan, stop it, and change it.</h3>
+            <ol class="wf-steps">
+              <li><b>Ask</b> Clarify if the request is vague.</li>
+              <li><b>Plan</b> Show steps before acting.</li>
+              <li><b>Act</b> Call only permitted tools.</li>
+              <li><b>Control</b> Edit, cancel, or approve.</li>
+            </ol>
+            <p class="wf-proof">AugMap is the flagship: maps you can ask questions of, with a plan-first mobile redesign. GO207's Gemini tagging is a team feature; I led UX and the front end so people could find the tagged events.</p>
+            <p class="wf-next">Next: a working Portland route-planning demo with errors, sources, and user control.</p>
+          </article>
+        </div>
+
         <div class="show-grid">
 
           <article class="show reveal">
@@ -337,9 +399,9 @@
               </div>
             </div>
             <div class="show-copy">
-              <span class="sticker show-tag">AugMap · MCP</span>
+              <span class="sticker show-tag">Workflow C · AugMap</span>
               <h3>Maps you can ask questions.</h3>
-              <p>AugMap connects geospatial data to ChatGPT and Claude through MCP. I redesigned the app so people can find what it does and see their plan first.</p>
+              <p>I redesigned the app so people can find what it already does and see their plan first. Concepts handed off; a working route-planner demo is next.</p>
             </div>
           </article>
 
@@ -364,20 +426,12 @@
 <span class="t">&lt;/Button&gt;</span></code></pre>
             </div>
             <div class="show-copy">
-              <span class="sticker show-tag">Figma · React</span>
+              <span class="sticker show-tag">Workflow A · Admagic</span>
               <h3>From component to code.</h3>
-              <p>At Admagic.pro I built a 50-component design system serving 12 clients. I design the component and write the React that ships it.</p>
+              <p>A 50-component Figma system used across 12 clients. I designed the component and wrote the React that shipped it.</p>
             </div>
           </article>
 
-        </div>
-
-        <!-- skills by pillar -->
-        <div class="pillars reveal">
-          <div class="pillar"><span class="pl-name">Design</span><div class="pl-chips"><span>Product design</span><span>Interaction design</span><span>Design systems</span><span>Prototyping</span><span>Information architecture</span><span>Accessibility</span></div></div>
-          <div class="pillar"><span class="pl-name">Research</span><div class="pl-chips"><span>Stakeholder interviews</span><span>Usability testing</span><span>UX audits</span><span>Synthesis</span><span>Heuristic evaluation</span><span>Data visualization</span></div></div>
-          <div class="pillar"><span class="pl-name">Engineering</span><div class="pl-chips"><span>React</span><span>TypeScript</span><span>Python</span><span>Django · Flask</span><span>D3.js</span><span>REST APIs</span><span>Git</span></div></div>
-          <div class="pillar"><span class="pl-name">AI</span><div class="pl-chips"><span>Human-AI interaction</span><span>LLMs</span><span>MCP</span><span>Prompt engineering</span><span>AI workflows</span></div></div>
         </div>
       </div>
     </section>
@@ -534,6 +588,6 @@
     </section>
   </main>
 
-  <script src="js/main.js?v=13"></script>
+  <script src="js/main.js?v=14"></script>
 </body>
 </html>

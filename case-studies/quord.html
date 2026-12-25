@@ -9,8 +9,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Handjet:wght@100..900&family=Space+Mono:wght@400;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/styles.css?v=9" />
-  <link rel="stylesheet" href="../css/case.css?v=27" />
-  <link rel="stylesheet" href="../css/theme.css?v=22" />
+  <link rel="stylesheet" href="../css/case.css?v=28" />
+  <link rel="stylesheet" href="../css/theme.css?v=26" />
   <link rel="stylesheet" href="../css/case-journey.css?v=8" />
 </head>
 <body class="case-page case-qd">
@@ -70,6 +70,12 @@
         <div class="cs-body reveal">
           <p>Labs rarely have a fair way to share data. In QUORD, teams earn <b>Lumen</b> credits when their data is verified and spend them on other teams' data.</p>
           <blockquote class="cs-quote">Researchers had to see who owns the data, what it's worth <span class="tone-2">and where credits went.</span></blockquote>
+          <dl class="cs-goal">
+            <dt>What success looked like</dt>
+            <dd>A researcher can contribute data, see an estimate, and understand that Lumen arrives only after verification — not as a promise on submit.
+              <span class="note">Product UI I designed. Kinovi owned requirements and brand. No prototype test is published here yet.</span>
+            </dd>
+          </dl>
         </div>
       </div>
     </section>
@@ -119,7 +125,21 @@
             </div>
           </div>
         </div>
-        <p class="cs-caption">Conceptual IA, based on the designs.</p>
+        <div class="blueprint reveal" aria-label="Service blueprint for QUORD roles">
+          <span class="bp-h"></span>
+          <span class="bp-h">Researchers</span>
+          <span class="bp-h">Admins</span>
+          <span class="bp-lane">Frontstage</span>
+          <div class="bp-cell"><b>Contribute and discover</b><span>Upload, set access, review the Lumen estimate, confirm.</span></div>
+          <div class="bp-cell"><b>Org and exchange</b><span>Invite members, assign roles, verify datasets, review flagged transactions.</span></div>
+          <span class="bp-lane">Backstage</span>
+          <div class="bp-cell"><b>Pending verification</b><span>Credits are not issued on submit. Status stays pending.</span></div>
+          <div class="bp-cell"><b>Sharing rules</b><span>Open, Consortium or Private. Access requests need approval.</span></div>
+          <span class="bp-lane">Exceptions</span>
+          <div class="bp-cell"><b>The estimate</b><span>Shown too early, a credit value reads like a promise. That was the trickiest screen.</span></div>
+          <div class="bp-cell"><b>Verification lag</b><span>Lumen arrives only after review. The UI has to say so.</span></div>
+        </div>
+        <p class="cs-caption">Conceptual service map from the designs. Frontstage actions I specified; verification is Kinovi's backstage process.</p>
       </div>
     </section>
 
@@ -262,15 +282,8 @@
       <div class="wrap cs-grid">
         <span class="cs-label">08 · AI in my process</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">How I used AI <span class="tone-2">along the way.</span></h2>
-          <div class="aip-wrap">
-            <table class="aip">
-              <thead><tr><th>Stage</th><th>Tool</th><th>What I used it for</th><th>What I kept or changed</th></tr></thead>
-              <tbody>
-                <tr><td>Research &amp; synthesis</td><td>Claude</td><td>Understanding GPCR data sharing and Kinovi's requirements.</td><td>A starting point. The design calls were mine.</td></tr><tr><td>Structure &amp; flows</td><td>Claude</td><td>Mapping roles and contribution steps.</td><td>Became the flows I designed in Figma.</td></tr>
-              </tbody>
-            </table>
-          </div>
+          <h2 class="h-display">Claude helped me learn the domain. <span class="tone-2">The design calls were mine.</span></h2>
+          <p>I used Claude to get oriented on GPCR data sharing and to sketch role maps. Those sketches became Figma flows only after I checked them against Kinovi's requirements. The Lumen estimate staying an estimate, not a promise, is a call I made in the interface.</p>
         </div>
       </div>
     </section>
