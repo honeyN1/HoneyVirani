@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AYRYX · Case study · Honey Virani</title>
+  <title>AYRYX case study | Honey Virani</title>
   <meta name="description" content="AYRYX: restructuring the website of an aviation intelligence startup through information architecture, interactive storytelling and 3D web development. A work-in-progress case study by Honey Virani." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -11,35 +11,44 @@
   <link rel="stylesheet" href="../css/styles.css?v=9" />
   <link rel="stylesheet" href="../css/case.css?v=27" />
   <link rel="stylesheet" href="../css/theme.css?v=22" />
+  <link rel="stylesheet" href="../css/case-journey.css?v=8" />
 </head>
 <body class="case-page case-ay">
 
-  <header class="site-header">
-    <a href="../index.html" class="sticker logo" aria-label="Honey Virani — home">
-      <span class="logo-mark" aria-hidden="true">✦</span>
-      <span>HV</span>
-    </a>
-
-    <nav class="sticker nav" aria-label="Case study">
-      <span class="nav-indicator" aria-hidden="true"></span>
-      <a href="#overview">Overview</a>
-      <a href="#structure">Structure</a>
-      <a href="#audience">Audience</a>
-      <a href="#story">Story</a>
-      <a href="#evolution">Evolution</a>
-    </nav>
-
-    <a class="sticker back" href="../index.html#work">← All work</a>
+  <header class="chrome">
+    <a class="home" href="../index.html#work" aria-label="Back to all work"><b aria-hidden="true">‹</b><span>All work</span></a>
+    <p class="pixel-pill">AYRYX</p>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open case study menu"><span></span></button>
   </header>
+  <nav class="menu" id="menu" aria-label="Case study">
+    <ol>
+      <li><a href="#overview"><i>1</i>Overview</a></li>
+      <li><a href="#structure"><i>2</i>Structure</a></li>
+      <li><a href="#audience"><i>3</i>Audience</a></li>
+      <li><a href="#story"><i>4</i>Story</a></li>
+      <li><a href="#evolution"><i>5</i>Evolution</a></li>
+      <li class="sep"><a href="go207.html"><i>→</i>Next case study</a></li>
+      <li><a href="../index.html#work"><i>‹</i>All work</a></li>
+      <li><a href="../assets/Honey_Virani_Resume.pdf" download><i>↓</i>Resume</a></li>
+    </ol>
+  </nav>
 
   <main>
     <!-- ============ HERO ============ -->
     <section class="cs-hero" id="overview">
+      <img class="cs-bg" src="../assets/nature/sky.jpg" alt="" width="1680" height="1120" />
       <div class="wrap">
-        <span class="cs-kicker reveal">Case study · 05 · Aviation · Interaction design</span>
+        <div class="cs-folder">
+          <div class="tabs">
+            <span class="t1">Case 05</span>
+            <a class="t2" href="../index.html#work">All work</a>
+            <a class="t3" href="go207.html">Next →</a>
+          </div>
+          <div class="cs-folder-body">
+            <i class="cs-burst" aria-hidden="true"></i><i class="cs-burst b2" aria-hidden="true"></i>
         <h1 class="cs-title reveal" style="--rd:.05s">AYRYX</h1>
         <p class="cs-tagline h-display reveal" style="--rd:.1s">Explaining the airspace,<br /><span class="tone-2">one scroll at a time.</span></p>
-        <p class="cs-lede reveal" style="--rd:.15s">A new website for an aviation intelligence startup, built around a clearer structure, a scroll-driven story and 3D aircraft in Three.js.</p>
+        <p class="cs-lede reveal" style="--rd:.15s">A new website for an aviation intelligence startup, told through scroll and 3D aircraft.</p>
 
         <dl class="cs-meta reveal" style="--rd:.2s">
           <div><dt>My role</dt><dd>UI/UX designer &amp; web developer</dd></div>
@@ -49,6 +58,8 @@
           <div><dt>Status</dt><dd class="ay-status"><i aria-hidden="true"></i>Work in progress</dd></div>
         </dl>
       </div>
+        </div>
+      </div>
     </section>
 
     <!-- ============ 02 CHALLENGE ============ -->
@@ -57,17 +68,16 @@
         <span class="cs-label">01 · Challenge</span>
         <div class="cs-body reveal">
           <h2 class="h-display">Hard-to-explain technology, <span class="tone-2">on a site that didn't explain it.</span></h2>
-          <p>AYRYX brings aircraft, airspace information and prediction into one connected picture. The old website had no clear structure, so visitors couldn't tell what the company did or how the product worked.</p>
-          <p>The new site needed to say what AYRYX does, how it works and why aviation teams should care, in that order.</p>
+          <p>AYRYX connects aircraft, airspace information and prediction. The old site gave visitors no path to understanding any of it.</p>
         </div>
       </div>
       <div class="wrap">
         <div class="prio">
-          <article class="prio-card reveal"><span class="prio-ico">◫</span><h3>Unclear structure</h3><p>The information architecture didn't guide visitors through the company and its product.</p></article>
-          <article class="prio-card reveal" style="--rd:.08s"><span class="prio-ico">◎</span><h3>Hidden mission</h3><p>It was hard to understand the company's mission and objectives.</p></article>
-          <article class="prio-card reveal" style="--rd:.16s"><span class="prio-ico">⇄</span><h3>Complex product</h3><p>The product architecture was difficult to communicate through the existing site.</p></article>
+          <article class="prio-card reveal"><span class="prio-ico">◫</span><h3>Unclear structure</h3><p>Nothing guided visitors through the site.</p></article>
+          <article class="prio-card reveal" style="--rd:.08s"><span class="prio-ico">◎</span><h3>Hidden mission</h3><p>The mission was hard to find.</p></article>
+          <article class="prio-card reveal" style="--rd:.16s"><span class="prio-ico">⇄</span><h3>Complex product</h3><p>The product was hard to explain.</p></article>
         </div>
-        <blockquote class="cs-quote ay-hmw reveal">How much of the technology can the site show <span class="tone-2">before it stops making sense to a pilot?</span></blockquote>
+        <blockquote class="cs-quote ay-hmw reveal">How much technology can the site show <span class="tone-2">before it loses a pilot?</span></blockquote>
       </div>
     </section>
 
@@ -77,12 +87,11 @@
         <span class="cs-label">02 · Constraints</span>
         <div class="cs-body reveal">
           <h2 class="h-display">A specialized audience <span class="tone-2">and a heavy medium.</span></h2>
-          <p>The site has to satisfy aviation professionals and still load quickly with 3D on the page.</p>
           <div class="ca">
             <div class="ca-col">
               <h3>Constraints</h3>
               <ul>
-                <li><b>A specialized audience</b><span>Airport operators, pilots and aviation professionals expect technical relevance, not marketing.</span></li><li><b>3D on the web</b><span>Three.js and scroll animation have to stay fast and readable on phones.</span></li><li><b>Still in progress</b><span>Everything here is a design direction, not a launched site.</span></li><li><b>No airline logos</b><span>The A320 model carries no airline name or logo. I stripped the markings before it went on the site.</span></li><li><b>Keep the live site's details</b><span>The new build carries over the live site's description, social links and company information.</span></li>
+                <li><b>3D on the web</b><span>Three.js and scroll animation must stay fast on phones.</span></li><li><b>No airline logos</b><span>I stripped all airline markings from the A320 model.</span></li><li><b>Keep the live site's details</b><span>Description, social links and company info carry over.</span></li>
               </ul>
             </div>
           </div>
@@ -96,19 +105,19 @@
         <span class="cs-label">03 · Restructuring</span>
         <div class="cs-body reveal">
           <h2 class="h-display">Structure first, <span class="tone-2">visuals second.</span></h2>
-          <p>Before any visuals, I worked out how the mission, technology and applications connect. The new structure lets visitors understand AYRYX one question at a time.</p>
+          <p>Before any visuals, I mapped how the mission, technology and applications connect, one question at a time.</p>
         </div>
       </div>
       <div class="wrap">
         <ol class="ay-path reveal" aria-label="The questions a visitor should be able to answer, in order">
-          <li><i>1</i><b>What problem does AYRYX address?</b></li>
-          <li><i>2</i><b>What is the company building?</b></li>
-          <li><i>3</i><b>How does the technology work?</b></li>
-          <li><i>4</i><b>Where can it be applied?</b></li>
-          <li><i>5</i><b>Why does it matter to aviation professionals?</b></li>
+          <li><i>1</i><b>What problem does it address?</b></li>
+          <li><i>2</i><b>What is AYRYX building?</b></li>
+          <li><i>3</i><b>How does it work?</b></li>
+          <li><i>4</i><b>Where does it apply?</b></li>
+          <li><i>5</i><b>Why should aviation care?</b></li>
         </ol>
 
-        <h3 class="hq-sub reveal">Information architecture transformation</h3>
+        <h3 class="hq-sub reveal">Information architecture, before and after</h3>
         <div class="ay-ia reveal" aria-label="Information architecture before and after">
           <div class="ay-ia-panel ay-ia-before">
             <span class="ay-ia-tag">Previous experience</span>
@@ -118,7 +127,7 @@
               <span style="--x:12%;--y:72%;--r:-2deg">Disconnected content</span>
             </div>
             <ul class="ay-sr"><li>Unclear mission</li><li>Complex product information</li><li>Disconnected content</li></ul>
-            <p>Visitors struggle to understand the product's purpose and architecture.</p>
+            <p>Purpose and product were hard to follow.</p>
           </div>
           <div class="ay-ia-arrow" aria-hidden="true">→</div>
           <div class="ay-ia-panel ay-ia-after">
@@ -129,10 +138,10 @@
               <li><i>03</i>Applications</li>
               <li><i>04</i>Industry value</li>
             </ol>
-            <p>A foundation for the visual and interactive experience.</p>
+            <p>The base for the visual story.</p>
           </div>
         </div>
-        <p class="cs-caption">Conceptual content hierarchy, not the final website sitemap.</p>
+        <p class="cs-caption">Conceptual hierarchy, not the final sitemap.</p>
       </div>
     </section>
 
@@ -142,23 +151,23 @@
         <span class="cs-label">04 · Audience</span>
         <div class="cs-body reveal">
           <h2 class="h-display">Designing for <span class="tone-2">aviation professionals.</span></h2>
-          <p>Airport operators, pilots and aviation professionals see through generic marketing and animation for its own sake. So the design leads with technical relevance, specific messaging and a clear structure, and shows uses beyond safety.</p>
+          <p>This audience sees through marketing, so specifics come first.</p>
         </div>
       </div>
       <div class="wrap">
         <div class="ay-aud reveal">
           <span><i aria-hidden="true">⌖</i>Airport operators</span>
           <span><i aria-hidden="true">✈</i>Pilots</span>
-          <span><i aria-hidden="true">◉</i>Aviation industry professionals</span>
+          <span><i aria-hidden="true">◉</i>Aviation professionals</span>
         </div>
         <div class="ay-tone reveal" style="--rd:.08s">
           <div class="ay-tone-col t-no">
-            <span class="ay-tone-head">✕ Not enough on its own</span>
-            <ul><li>Generic marketing language</li><li>Animation for its own sake</li><li>Safety as the only story</li></ul>
+            <span class="ay-tone-head">✕ Not enough alone</span>
+            <ul><li>Generic marketing</li><li>Motion for its own sake</li><li>Safety as the only story</li></ul>
           </div>
           <div class="ay-tone-col t-yes">
-            <span class="ay-tone-head">✓ What the design prioritizes</span>
-            <ul><li>Technical relevance</li><li>Specific messaging</li><li>Clarity of structure</li><li>The broader applications of the technology</li></ul>
+            <span class="ay-tone-head">✓ Prioritized</span>
+            <ul><li>Technical relevance</li><li>Specific messaging</li><li>Clear structure</li><li>Uses beyond safety</li></ul>
           </div>
         </div>
       </div>
@@ -170,25 +179,25 @@
         <span class="cs-label">05 · Narrative</span>
         <div class="cs-body reveal">
           <h2 class="h-display">Live. Analyzed. <span class="tone-2">Predictive.</span></h2>
-          <p>The story moves through three stages, Live, Analyzed and Predictive, so each capability builds on the one before it.</p>
+          <p>Each stage builds on the one before.</p>
         </div>
       </div>
       <div class="wrap">
         <div class="ay-stages">
           <article class="ay-stage reveal">
             <span class="ay-stage-k">01 · Live</span>
-            <h3>The current airspace</h3>
-            <p>Understanding the airspace environment as it is right now.</p>
+            <h3>The airspace now</h3>
+            <p>What is happening right now.</p>
           </article>
           <article class="ay-stage reveal" style="--rd:.08s">
             <span class="ay-stage-k">02 · Analyzed</span>
-            <h3>Interpreting the information</h3>
-            <p>Turning aviation data into patterns people can read.</p>
+            <h3>Reading the data</h3>
+            <p>Aviation data turned into patterns.</p>
           </article>
           <article class="ay-stage reveal" style="--rd:.16s">
             <span class="ay-stage-k">03 · Predictive</span>
-            <h3>Forward-looking intelligence</h3>
-            <p>Communicating what is likely to happen next.</p>
+            <h3>What comes next</h3>
+            <p>Forward-looking intelligence.</p>
           </article>
         </div>
       </div>
@@ -200,11 +209,11 @@
         <span class="cs-label">06 · How it evolved</span>
         <div class="cs-body reveal">
           <h2 class="h-display">From one brief <span class="tone-2">to one pilot report.</span></h2>
-          <p>The brief was a single animation: a plane hits a thunderstorm, communication gets tricky, and AYRYX helps the plane land. Here is where it stands now, start to finish.</p>
+          <p>The brief was one animation: a plane hits a thunderstorm, and AYRYX helps it land.</p>
           <figure class="shot hq-video">
             <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>screen recording · the current site</span></div>
             <video src="../assets/ayryx/site-walkthrough.mp4" poster="../assets/ayryx/site-walkthrough-poster.jpg" muted loop playsinline controls preload="metadata" aria-label="Screen recording scrolling through the AYRYX site: the A320 hero, a pilot reporting icing over JFK, the report heard by an AYRYX sensor and passed to inbound flights, then the product, team and contact sections"></video>
-            <figcaption>The full scroll: one pilot report, from the radio call to every inbound flight.</figcaption>
+            <figcaption>One pilot report, from radio call to every inbound flight.</figcaption>
           </figure>
         </div>
       </div>
@@ -216,13 +225,12 @@
         <span class="cs-label">07 · AI in my process</span>
         <div class="cs-body reveal">
           <h2 class="h-display">How I used AI <span class="tone-2">along the way.</span></h2>
-          <p>Where AI sped up the work, and where my own judgment had to take over.</p>
           <div class="aip-wrap">
             <table class="aip">
               <thead><tr><th>Stage</th><th>Tool</th><th>What I used it for</th><th>What I kept or changed</th></tr></thead>
               <tbody>
-                <tr><td>Build: first scenes</td><td>Cursor</td><td>Drafting the first Three.js scenes: the globe hero, the nine-screen cinematic story, the Google 3D Tiles airspace and the A320 approach.</td><td>I kept the 3D Tiles airspace and the A320. The globe hero was cut back ("clutter removed"), and the cinematic story was replaced by the relay story.</td></tr>
-                <tr><td>Build: story and motion</td><td>Claude Code</td><td>The scroll sequences and transitions, the radar cursor, and the relay story in the hero.</td><td>The relay story became the hero. I also used it to strip airline and manufacturer markings from the aircraft model and to carry over the live site's company details.</td></tr>
+                <tr><td>Build: first scenes</td><td>Cursor</td><td>First Three.js scenes: globe hero, nine-screen story, Google 3D Tiles airspace, A320 approach.</td><td>Kept the airspace and A320; cut back the globe and replaced the story.</td></tr>
+                <tr><td>Build: story and motion</td><td>Claude Code</td><td>Scroll sequences, transitions, radar cursor and the relay story.</td><td>The relay story became the hero.</td></tr>
               </tbody>
             </table>
           </div>
@@ -235,9 +243,9 @@
       <div class="wrap">
         <span class="cs-label">08 · Current direction</span>
         <blockquote class="cs-big-quote reveal">Work in progress. <span class="tone-2">Nothing here is live yet.</span></blockquote>
-        <p class="am-reflect reveal">I'm still working through the storytelling and visual design with the AYRYX team, so everything on this page is a design direction. The open question is how much 3D the site can carry before it slows down on a phone.</p>
+        <p class="am-reflect reveal">I'm still shaping it with the AYRYX team. The open question: how much 3D can the site carry before it slows down on a phone?</p>
         <div class="cs-skills reveal">
-          <span>Complete website redesign</span><span>Information architecture</span><span>Technical product communication</span><span>Industry-specific UX</span><span>3D web development</span><span>Scroll-driven storytelling</span><span>Design to development</span><span>Motion &amp; interaction design</span><span>Figma</span><span>Three.js</span><span>GSAP</span>
+          <span>Information architecture</span><span>Technical product communication</span><span>Scroll-driven storytelling</span><span>Motion &amp; interaction design</span><span>3D web development</span><span>Three.js</span>
         </div>
       </div>
     </section>
@@ -251,21 +259,25 @@
           <span class="next-line">AI event discovery for Maine</span>
           <span class="next-go" aria-hidden="true">→</span>
         </a>
-        <a class="sticker back back-bottom" href="../index.html#work">← Back to all work</a>
       </div>
     </section>
   </main>
 
-  <footer class="cs-footer">
-    <div class="wrap cs-footer-in">
-      <span>© 2026 Honey Virani</span>
-      <span class="cs-footer-links">
-        <a href="https://www.linkedin.com/in/honey-virani" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="mailto:virani.ho@northeastern.edu">virani.ho@northeastern.edu</a>
-      </span>
+  <footer class="cs-footer cj-foot">
+    <img class="cs-bg" src="../assets/nature/leaf.jpg" alt="" width="1680" height="945" loading="lazy" />
+    <div class="cj-foot-in">
+      <h2>Let's talk</h2>
+      <p>Open to Summer 2027 internships in product design, UX research and UX engineering.</p>
+      <div class="cj-links">
+        <a class="cj-btn" href="mailto:virani.ho@northeastern.edu">Email me</a>
+        <a class="cj-btn ghost" href="https://www.linkedin.com/in/honey-virani" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="cj-btn ghost" href="../assets/Honey_Virani_Resume.pdf" download>Resume ↓</a>
+      </div>
+      <div class="cj-legal"><span>© 2026 Honey Virani</span><span>Designed &amp; coded in Portland, Maine</span></div>
     </div>
   </footer>
 
   <script src="../js/case.js?v=10"></script>
+  <script src="../js/case-chrome.js?v=1"></script>
 </body>
 </html>

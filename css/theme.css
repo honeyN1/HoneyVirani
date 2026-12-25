@@ -433,3 +433,52 @@ div.sec-lede p + p { margin-top: 12px; }
 /* case studies: clearer way back */
 .case-page .site-header .back { background: var(--grad-blue); color: #fff; }
 .back-bottom { display: inline-flex; align-items: center; height: 48px; margin-top: 18px; padding: 0 20px; font-size: 15px; font-weight: 700; }
+
+/* ---------- Recruiter essentials (Dec 15) ---------- */
+/* hero: roles, supporting line, CTAs, location */
+.hero-roles { margin: 16px 0 0; font: 600 14px/1.4 var(--body); letter-spacing: .02em; color: var(--blue); }
+.hero-a .lede { max-width: 620px; margin: 10px auto 0; }
+.hero-ctas { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.hero-cta { height: 44px; padding: 0 20px; font-weight: 600; font-size: 15px; }
+.hero-cta.primary { background: var(--grad-blue); color: #fff; }
+.hero-meta { margin: 12px 0 0; font-size: 13px; color: var(--muted); }
+.hero-a .hero-roles, .hero-a .hero-ctas, .hero-a .hero-meta { opacity: 0; animation: wordIn .8s var(--ease) .9s forwards; }
+.hero-a .hero-ctas { animation-delay: 1.05s; }
+.hero-a .hero-meta { animation-delay: 1.15s; }
+@media (prefers-reduced-motion: reduce) {
+  .hero-a .hero-roles, .hero-a .hero-ctas, .hero-a .hero-meta { opacity: 1; }
+}
+@media (max-width: 600px) {
+  .hero-roles { font-size: 12px; margin-top: 10px; }
+  .hero-a .lede { font-size: 14px; max-width: 320px; }
+  .hero-ctas { margin-top: 12px; gap: 8px; }
+  .hero-cta { height: 40px; padding: 0 14px; font-size: 14px; }
+  .hero-meta { font-size: 12px; margin-top: 10px; }
+}
+
+/* header resume button */
+.resume-btn { height: 48px; padding: 0 18px; font-weight: 600; font-size: 14px; margin-left: auto; margin-right: 8px; }
+@media (max-width: 1240px) { .email-text { display: none; } .email { padding: 0 4px; } }
+@media (max-width: 860px) { .resume-btn { display: none; } }
+
+/* project cards: tech line */
+.cases .case-stack { font: 500 12.5px/1.4 var(--mono); color: #555863; padding-right: 44px; text-align: left; }
+
+/* experience & education */
+.xp { padding: 120px 0; background: var(--paper); }
+.xp-resume { height: 44px; padding: 0 20px; margin-top: 16px; font-weight: 600; font-size: 15px; }
+.xp-grid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 48px; }
+.xp-head { font: 600 13px/1 var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--blue); margin: 0 0 8px; }
+.xp-head:not(:first-child) { margin-top: 40px; }
+.xp-list { list-style: none; margin: 0; padding: 0; }
+.xp-list li { padding: 20px 0; border-top: 1px solid var(--line); }
+.xp-when { display: block; font: 500 12.5px/1.4 var(--mono); color: #555863; margin-bottom: 6px; }
+.xp-list h4 { margin: 0; font-size: 19px; font-weight: 650; line-height: 1.3; }
+.xp-list h4 span { font-weight: 500; color: #555863; font-size: 15px; }
+.xp-org { margin: 4px 0 0; color: #3d3f47; font-size: 15px; }
+.xp-list p:not(.xp-org) { margin: 8px 0 0; font-size: 15px; line-height: 1.55; color: #3d3f47; max-width: 62ch; }
+@media (max-width: 860px) { .xp-grid { grid-template-columns: 1fr; gap: 8px; } .xp { padding: 80px 0; } }
+/* make room for the hero CTAs: portrait sits lower and a bit smaller */
+@media (min-width: 601px) {
+  .portrait { top: calc(max(110px, 14vh) + 292px); width: min(300px, 60vw); }
+}

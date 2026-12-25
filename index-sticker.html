@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Honey Virani | Product Designer &amp; UX Engineer</title>
+  <meta name="description" content="Honey Virani is a product designer and UX engineer researching, designing, and building digital experiences across AI, healthcare, aviation, and enterprise products." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..800&family=Handjet:wght@100..900&family=Space+Mono:wght@400;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=12" />
+  <link rel="stylesheet" href="css/theme.css?v=25" />
+</head>
+<body>
+
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <a href="#top" class="sticker logo" aria-label="Honey Virani — home">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      <span>HV</span>
+    </a>
+
+    <nav class="sticker nav" id="site-nav" aria-label="Main">
+      <span class="nav-indicator" aria-hidden="true"></span>
+      <a href="#work">Work</a>
+      <a href="#research">Approach</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="sticker resume-btn" href="assets/Honey_Virani_Resume.pdf" download>Resume ↓</a>
+    <button class="sticker email" type="button" data-email="virani.ho@northeastern.edu" aria-label="Copy email address virani.ho@northeastern.edu">
+      <span class="email-text" aria-hidden="true">virani.ho@northeastern.edu</span>
+      <span class="btn-brand email-copy" aria-hidden="true">Copy</span>
+    </button>
+    <span class="visually-hidden" role="status" aria-live="polite" data-email-status></span>
+    <a class="sticker say-hi" href="mailto:virani.ho@northeastern.edu">Say hi ↗</a>
+
+    <button class="sticker menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ============ 1 · HERO (pinned) ============ -->
+    <section class="hero" id="top">
+      <div class="hero-stage">
+
+        <div class="hero-copy hero-a">
+          <h1 class="h-display">
+            <span class="w">I</span> <span class="w">research</span> <span class="w">&amp;</span> <span class="w">design</span> <span class="w">products,</span><br />
+            <span class="tone-2"><span class="w">then</span> <span class="w">build</span> <span class="w">them</span> <span class="w">in</span> <span class="w">code.</span></span>
+          </h1>
+          <p class="hero-roles">Product Designer · UI/UX Designer · UX Engineer</p>
+          <p class="lede">I turn complex problems into intuitive digital experiences through research, thoughtful interaction design, and front-end development.</p>
+          <div class="hero-ctas">
+            <a class="sticker hero-cta primary" href="#work">View my work ↗</a>
+            <a class="sticker hero-cta" href="assets/Honey_Virani_Resume.pdf" download>Download resume ↓</a>
+          </div>
+          <p class="hero-meta">Portland, Maine · Northeastern University</p>
+        </div>
+
+        <div class="hero-copy hero-b" aria-hidden="true">
+          <h2 class="h-display">A little more<br /><span class="tone-2">about me.</span></h2>
+        </div>
+
+        <!-- floating code tokens -->
+        <div class="tokens" aria-hidden="true">
+          <span style="--x:14%;--y:44%;--d:.6">.tsx</span>
+          <span style="--x:82%;--y:36%;--d:1.2">200 OK</span>
+          <span style="--x:76%;--y:48%;--d:.8">auto layout</span>
+          <span style="--x:85%;--y:55%;--d:1.4" class="b">MCP</span>
+          <span style="--x:18%;--y:62%;--d:1">~/</span>
+          <span style="--x:80%;--y:66%;--d:.7" class="b">d3.scale()</span>
+          <span style="--x:70%;--y:72%;--d:1.3">WCAG AA</span>
+          <span style="--x:86%;--y:76%;--d:.9" class="b">p &lt; 0.05</span>
+          <span style="--x:64%;--y:82%;--d:1.1">{ }</span>
+          <span style="--x:20%;--y:84%;--d:.5">useState()</span>
+          <span style="--x:30%;--y:90%;--d:1.2">flex-gap</span>
+          <span style="--x:74%;--y:88%;--d:.6">n = 5 users</span>
+          <span style="--x:10%;--y:74%;--d:1.5">git push</span>
+          <span style="--x:58%;--y:94%;--d:.8">Figma</span>
+        </div>
+
+        <!-- portrait -->
+        <figure class="portrait">
+          <img class="portrait-photo" src="assets/portrait.jpg?v=4" width="900" height="1200" alt="Honey Virani smiling on the rocky Maine coast" />
+
+          <p class="hand-note" aria-hidden="true">
+            Honey Virani,<br />nice to meet you
+            <svg viewBox="0 0 120 40" class="hand-arrow"><path d="M4 8 C 40 40, 80 38, 112 22" /><path d="M100 14 L113 22 L101 31" /></svg>
+          </p>
+
+          <button class="sticker hi" type="button" aria-label="Say hi">
+            <span>Hi, I'm Honey</span>
+            <span class="wave" aria-hidden="true">👋</span>
+          </button>
+        </figure>
+
+        <div class="scroll-cue" aria-hidden="true"><span></span></div>
+      </div>
+    </section>
+
+    <!-- ============ 2 · INTRO (pinned, word-by-word reveal) ============ -->
+    <section class="intro" id="about">
+      <div class="intro-stage">
+        <p class="intro-kicker reveal-words">
+          Currently designing with startups and nonprofits at
+          <span class="punct"><span class="sticker logo-chip"><span class="lc-mark" aria-hidden="true" style="--c:#c8102e">N</span>Northeastern University</span>.</span>
+          Previously at
+          <span class="sticker logo-chip"><span class="lc-mark" aria-hidden="true" style="--c:var(--brand)">A</span>Admagic.pro</span>
+          and
+          <span class="punct"><span class="sticker logo-chip"><span class="lc-mark" aria-hidden="true" style="--c:#141414">C</span>CreArt Solutions</span>.</span>
+        </p>
+
+        <p class="intro-big reveal-words">
+          No two weeks look quite the same. Some begin with
+          <span class="chip chip-blue">conversations</span> with founders, others with a blank
+          <span class="chip chip-pink">Figma</span> canvas or a few lines of
+          <span class="punct"><span class="chip chip-lime">code</span>.</span>
+        </p>
+
+        <p class="intro-more reveal-words">
+          Along the way, I've worked with
+          <span class="chip chip-outline"><span class="count" data-to="20">0</span>+</span> organizations across 8+ industries,
+          each bringing a different perspective to design.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 6 · SELECTED WORK ============ -->
+    <section class="work" id="work">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="h-display reveal">Selected <span class="tone-2">work.</span></h2>
+          <p class="sec-lede reveal" style="--rd:.1s">Five case studies across AI, healthcare, science, aviation and community tech. Most of them I also helped build.</p>
+        </div>
+
+        <ol class="cases">
+          <li><a class="case reveal" href="case-studies/go207.html" data-c="#b8f04a" data-fg="#141414" data-name="GO207" data-line="Discover local. Connect through culture." data-stack="Squarespace · custom front end · AI classification" style="--rd:0.05s">
+            <span class="case-img"><img src="assets/go207/cover.jpg?v=3" width="1600" height="1000" alt="GO207 homepage with the clapping-hands wordmark, and an event card" loading="lazy" /></span>
+            <span class="case-num">01</span>
+            <span class="case-name">GO207</span>
+            <span class="case-line">AI event discovery for Maine</span>
+            <span class="case-tags"><span>Zero-to-one product · In final testing</span><span>PM, UI/UX &amp; front-end dev</span></span>
+            <span class="case-stack">Squarespace · custom front end · AI tags</span>
+            <span class="case-go" aria-hidden="true">↗</span>
+          </a></li>
+          <li><a class="case reveal" href="case-studies/augmap.html" data-c="#1f3dff" data-fg="#fff" data-name="AugMap" data-line="Geospatial AI that talks to LLMs over MCP" data-stack="Human-AI interaction · MCP" style="--rd:0.10s">
+            <span class="case-img"><img src="assets/augmap/cover.jpg?v=3" width="1600" height="1000" alt="AugMap redesign: the Trip view with a road trip across Maine, and the Explore view with places to add along the route" loading="lazy" /></span>
+            <span class="case-num">02</span>
+            <span class="case-name">AugMap</span>
+            <span class="case-line">Geospatial AI that talks to LLMs over MCP</span>
+            <span class="case-tags"><span>Product redesign · Handed off as concepts</span><span>UX evaluation &amp; UI/UX design</span></span>
+            <span class="case-stack">Figma · tested over MCP in ChatGPT &amp; Claude</span>
+            <span class="case-go" aria-hidden="true">↗</span>
+          </a></li>
+          <li><a class="case reveal" href="case-studies/hospital-quality-explorer.html" data-c="#ff4fa3" data-fg="#fff" data-name="Hospital Quality Explorer" data-line="Public healthcare data, made explorable" data-stack="Figma · D3.js · Django · Flask" style="--rd:0.15s">
+            <span class="case-img"><img src="assets/hqe/cover.jpg?v=3" width="1600" height="1000" alt="Hospital Quality Explorer clinical dashboard, and hospital search in card view" loading="lazy" /></span>
+            <span class="case-num">03</span>
+            <span class="case-name">Hospital Quality Explorer</span>
+            <span class="case-line">Public healthcare data, made explorable</span>
+            <span class="case-tags"><span>Class project · Delivered</span><span>UI &amp; data viz lead, front-end development</span></span>
+            <span class="case-stack">Figma · D3.js · Django · Flask</span>
+            <span class="case-go" aria-hidden="true">↗</span>
+          </a></li>
+          <li><a class="case reveal" href="case-studies/quord.html" data-c="#7b5cff" data-fg="#fff" data-name="QUORD™" data-line="A credit-based scientific data exchange for collaborative GPCR research" data-stack="Enterprise product · Scientific UX · Systems design" style="--rd:0.20s">
+            <span class="case-img"><img src="assets/quord/cover.jpg?v=3" width="1600" height="1000" alt="QUORD overview dashboard with Lumen balance, and the Lumen transactions panel" loading="lazy" /></span>
+            <span class="case-num">04</span>
+            <span class="case-name">QUORD™ <span class="tone-2">by Kinovi</span></span>
+            <span class="case-line">Designing a credit-based scientific data exchange</span>
+            <span class="case-tags"><span>Enterprise product · Biotech</span><span>Product design &amp; interaction design</span></span>
+            <span class="case-stack">Figma</span>
+            <span class="case-go" aria-hidden="true">↗</span>
+          </a></li>
+          <li><a class="case reveal" href="case-studies/ayryx.html" data-c="#8fd3ff" data-fg="#141414" data-name="AYRYX" data-line="A new website for an aviation intelligence startup" data-stack="Information architecture · 3D web · Motion · Work in progress" style="--rd:0.25s">
+            <span class="case-img"><img src="assets/ayryx/cover.jpg?v=3" width="1600" height="1000" alt="AYRYX homepage hero with a 3D A320, and the pilot report scene" loading="lazy" /></span>
+            <span class="case-num">05</span>
+            <span class="case-name">AYRYX</span>
+            <span class="case-line">A new website for an aviation intelligence startup</span>
+            <span class="case-tags"><span>Website redesign · Work in progress</span><span>UI/UX design &amp; web development</span></span>
+            <span class="case-stack">Three.js · GSAP</span>
+            <span class="case-go" aria-hidden="true">↗</span>
+          </a></li>
+          <li><a class="case case-more reveal" href="mailto:virani.ho@northeastern.edu?subject=Portfolio%20sneak%20peek" style="--rd:0.30s">
+            <span class="case-img case-more-art" aria-hidden="true"><b>Coming</b><span>soon</span></span>
+            <span class="case-num">06</span>
+            <span class="case-name">More work</span>
+            <span class="case-line">More case studies on the way.</span>
+            <span class="case-tags"><span>In progress</span><span>Ask me for a sneak peek</span></span>
+            <span class="case-stack">&nbsp;</span>
+            <span class="case-go" aria-hidden="true">↗</span>
+          </a></li>
+        </ol>
+
+
+        <!-- companies -->
+        <div class="logo-wall reveal">
+          <h3 class="lw-title">Companies I've worked with</h3>
+          <div class="lw-marquee">
+            <ul class="lw-track">
+              <li><span class="lw-logo"><img src="assets/logos/cam.png" alt="" loading="lazy" /></span><span class="lw-label">CAM</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/augmap.svg" alt="" loading="lazy" /></span><span class="lw-label">AugMap</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/kinovi-t.png" alt="" loading="lazy" /></span><span class="lw-label">Kinovi</span></li>
+              <li><span class="lw-logo white"><img src="assets/logos/ayryx-white.png" alt="" loading="lazy" /></span><span class="lw-label">AYRYX</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/cardsight.png" alt="" loading="lazy" /></span><span class="lw-label">CardSight AI</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/restoration-medicine.png?v=2" alt="" loading="lazy" /></span><span class="lw-label">Restoration Medicine</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/sandorf.png" alt="" loading="lazy" /></span><span class="lw-label">Sandorf Passage</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/cushnoc-t.png" alt="" loading="lazy" /></span><span class="lw-label">Cushnoc Brewing</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/good-tern.png" alt="" loading="lazy" /></span><span class="lw-label">Good Tern Co-op</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/flc.png" alt="" loading="lazy" /></span><span class="lw-label">Family Leadership Center</span></li>
+              <li><span class="lw-logo white"><img src="assets/logos/visual-integrity-white.png" alt="" loading="lazy" /></span><span class="lw-label">Visual Integrity</span></li>
+              <li><span class="lw-logo lw-word">Yass Ween</span></li>
+              <li><span class="lw-logo lw-word">RECOM LLC</span></li>
+            </ul>
+            <ul class="lw-track" aria-hidden="true">
+              <li><span class="lw-logo"><img src="assets/logos/cam.png" alt="" loading="lazy" /></span><span class="lw-label">CAM</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/augmap.svg" alt="" loading="lazy" /></span><span class="lw-label">AugMap</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/kinovi-t.png" alt="" loading="lazy" /></span><span class="lw-label">Kinovi</span></li>
+              <li><span class="lw-logo white"><img src="assets/logos/ayryx-white.png" alt="" loading="lazy" /></span><span class="lw-label">AYRYX</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/cardsight.png" alt="" loading="lazy" /></span><span class="lw-label">CardSight AI</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/restoration-medicine.png?v=2" alt="" loading="lazy" /></span><span class="lw-label">Restoration Medicine</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/sandorf.png" alt="" loading="lazy" /></span><span class="lw-label">Sandorf Passage</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/cushnoc-t.png" alt="" loading="lazy" /></span><span class="lw-label">Cushnoc Brewing</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/good-tern.png" alt="" loading="lazy" /></span><span class="lw-label">Good Tern Co-op</span></li>
+              <li><span class="lw-logo"><img src="assets/logos/flc.png" alt="" loading="lazy" /></span><span class="lw-label">Family Leadership Center</span></li>
+              <li><span class="lw-logo white"><img src="assets/logos/visual-integrity-white.png" alt="" loading="lazy" /></span><span class="lw-label">Visual Integrity</span></li>
+              <li><span class="lw-logo lw-word">Yass Ween</span></li>
+              <li><span class="lw-logo lw-word">RECOM LLC</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 4 · RESEARCH ============ -->
+    <section class="research" id="research">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="h-display reveal">Research,<br /><span class="tone-2">before pixels.</span></h2>
+          <div class="sec-lede reveal" style="--rd:.1s">
+            <p>Working with founders, scientists, and nonprofits often means stepping into unfamiliar worlds. Each project begins with plenty of questions and an understanding of the people who will use what we build.</p>
+          </div>
+        </div>
+
+
+        <!-- methods -->
+        <div class="methods">
+          <article class="m-card reveal" style="--rd:0s">
+            <div class="m-art art-talk" aria-hidden="true">
+              <span class="bub b1">So who books the events?</span>
+              <span class="bub b2 me">Walk me through last Friday.</span>
+              <span class="bub b3">Honestly, a spreadsheet.</span>
+            </div>
+            <span class="sticker m-num">01</span>
+            <h3>Start with a conversation</h3>
+            <p>Conversations with founders, staff, and end users across 20+ organizations often shape a project before the first design.</p>
+          </article>
+
+          <article class="m-card reveal" style="--rd:.08s">
+            <div class="m-art art-audit" aria-hidden="true">
+              <div class="gauge">
+                <span class="g-target" style="--t:62.5%"><b>target 2.5s</b></span>
+                <span class="g-bar"><i style="--w:92.5%"></i></span>
+                <span class="g-val">3.7s</span>
+              </div>
+              <div class="audit-tags"><span class="ok">✓ contrast</span><span class="bad">✕ tap targets</span><span class="bad">✕ mobile load</span></div>
+            </div>
+            <span class="sticker m-num">02</span>
+            <h3>Take a closer look</h3>
+            <p>At Cushnoc Brewing, a performance audit found mobile pages took 3.7 seconds to load against a 2.5-second target.</p>
+          </article>
+
+          <article class="m-card reveal" style="--rd:.16s">
+            <div class="m-art art-synth" aria-hidden="true">
+              <i style="--c:#ffe27a;--x:12%;--y:18%;--gx:10%;--gy:22%"></i>
+              <i style="--c:#ffb3d1;--x:58%;--y:12%;--gx:22%;--gy:46%"></i>
+              <i style="--c:#ffe27a;--x:34%;--y:58%;--gx:16%;--gy:66%"></i>
+              <i style="--c:#c9d3ff;--x:76%;--y:52%;--gx:62%;--gy:22%"></i>
+              <i style="--c:#ffb3d1;--x:20%;--y:44%;--gx:74%;--gy:30%"></i>
+              <i style="--c:#c9d3ff;--x:48%;--y:34%;--gx:68%;--gy:58%"></i>
+              <span class="cluster c1">findability</span>
+              <span class="cluster c2">trust</span>
+            </div>
+            <span class="sticker m-num">03</span>
+            <h3>Connect the dots</h3>
+            <p>Affinity mapping turns shared frustrations into problems the team can work through together.</p>
+          </article>
+
+          <article class="m-card reveal" style="--rd:.24s">
+            <div class="m-art art-test" aria-hidden="true">
+              <div class="flow">
+                <span class="f-step">Figma</span><b>→</b><span class="f-step">Prototype</span><b>→</b><span class="f-step">Code</span>
+              </div>
+              <div class="testers"><i></i><i></i><i></i><i></i><i></i><span>5 staff tested</span></div>
+            </div>
+            <span class="sticker m-num">04</span>
+            <h3>Put ideas into practice</h3>
+            <p>At CreArt Solutions, five staff members tried the product before handoff.</p>
+          </article>
+        </div>
+
+        <div class="with reveal">
+          <span class="with-label">People I've had the opportunity to work with</span>
+          <span class="sticker">Founders</span><span class="sticker">Nonprofit teams</span><span class="sticker">Scientists</span><span class="sticker">Clinicians</span><span class="sticker">Engineers</span><span class="sticker">Students</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5 · SKILLS & AI ============ -->
+    <section class="skills" id="skills">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="h-display reveal">I build with AI every day.<br /><span class="tone-2">I still wonder when to trust it.</span></h2>
+          <p class="sec-lede reveal" style="--rd:.1s">I design AI products like AugMap, build with AI tools every day, and help Maine founders adopt AI at the Roux Institute. The part I want to research next sits in between: when should people trust what the machine says?</p>
+        </div>
+
+        <!-- showcase 2×2 -->
+        <div class="show-grid">
+
+          <article class="show reveal">
+            <div class="show-art art-ai" aria-hidden="true">
+              <span class="ai-q">Show flood-risk parcels near Portland</span>
+              <div class="ai-a">
+                <span class="ai-typing"><i></i><i></i><i></i></span>
+                <svg class="ai-map" viewBox="0 0 260 120">
+                  <rect width="260" height="120" rx="10" fill="#eef2f6" />
+                  <path d="M0 78 C 50 60, 90 96, 140 74 S 220 52, 260 66 L 260 120 L 0 120 Z" fill="#cfe3ff" />
+                  <path class="road" d="M20 10 L 110 112 M 160 0 L 200 120 M 0 40 L 260 30" stroke="#fff" stroke-width="5" fill="none" />
+                  <path class="parcel p1" d="M96 58 l26 -6 l6 20 l-24 6 z" />
+                  <path class="parcel p2" d="M150 50 l30 -4 l4 18 l-30 5 z" />
+                  <path class="parcel p3" d="M58 70 l22 -2 l2 16 l-22 2 z" />
+                </svg>
+                <span class="ai-meta"><b>3 parcels</b> · via MCP · <u>show sources</u></span>
+              </div>
+            </div>
+            <div class="show-copy">
+              <span class="sticker show-tag">AugMap · MCP</span>
+              <h3>Maps you can ask questions.</h3>
+              <p>AugMap connects geospatial data to ChatGPT and Claude through MCP. I redesigned the app so people can find what it does and see their plan first.</p>
+            </div>
+          </article>
+
+          <article class="show reveal">
+            <div class="show-art art-ds" aria-hidden="true">
+              <div class="ds-board">
+                <span class="ds-label">Button / variants</span>
+                <div class="ds-row">
+                  <span class="ds-btn primary">Book a call</span>
+                  <span class="ds-btn secondary">Learn more</span>
+                  <span class="ds-btn ghost">Skip</span>
+                </div>
+                <div class="ds-row">
+                  <span class="ds-chip">Tag</span><span class="ds-chip on">Selected</span><span class="ds-toggle"><i></i></span>
+                </div>
+                <span class="ds-count"><b class="count" data-to="50">0</b> components · 12 clients</span>
+              </div>
+              <pre class="ds-code"><code><span class="t">&lt;Button</span>
+  <span class="a">variant</span>=<span class="s">"primary"</span>
+  <span class="a">size</span>=<span class="s">"md"</span><span class="t">&gt;</span>
+  Book a call
+<span class="t">&lt;/Button&gt;</span></code></pre>
+            </div>
+            <div class="show-copy">
+              <span class="sticker show-tag">Figma · React</span>
+              <h3>From component to code.</h3>
+              <p>At Admagic.pro I built a 50-component design system serving 12 clients. I design the component and write the React that ships it.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- skills by pillar -->
+        <div class="pillars reveal">
+          <div class="pillar"><span class="pl-name">Design</span><div class="pl-chips"><span>Product design</span><span>Interaction design</span><span>Design systems</span><span>Prototyping</span><span>Information architecture</span><span>Accessibility</span></div></div>
+          <div class="pillar"><span class="pl-name">Research</span><div class="pl-chips"><span>Stakeholder interviews</span><span>Usability testing</span><span>UX audits</span><span>Synthesis</span><span>Heuristic evaluation</span><span>Data visualization</span></div></div>
+          <div class="pillar"><span class="pl-name">Engineering</span><div class="pl-chips"><span>React</span><span>TypeScript</span><span>Python</span><span>Django · Flask</span><span>D3.js</span><span>REST APIs</span><span>Git</span></div></div>
+          <div class="pillar"><span class="pl-name">AI</span><div class="pl-chips"><span>Human-AI interaction</span><span>LLMs</span><span>MCP</span><span>Prompt engineering</span><span>AI workflows</span></div></div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ============ EXPERIENCE & EDUCATION ============ -->
+    <section class="xp" id="experience">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 class="h-display reveal">Experience &amp;<br /><span class="tone-2">education.</span></h2>
+          <div class="sec-lede reveal" style="--rd:.1s">
+            <p>Design consulting at the Roux Institute, a promotion at a design studio, and a computer science degree in progress.</p>
+            <a class="sticker xp-resume" href="assets/Honey_Virani_Resume.pdf" download>Download resume ↓</a>
+          </div>
+        </div>
+
+        <div class="xp-grid">
+          <div class="xp-col reveal">
+            <h3 class="xp-head">Experience</h3>
+            <ol class="xp-list">
+              <li>
+                <span class="xp-when">Jul 2026 – Present</span>
+                <h4>UI/UX &amp; Visual Designer <span>(Design Consultant)</span></h4>
+                <p class="xp-org">Design Wizard, Roux Institute at Northeastern University · Portland, ME</p>
+                <p>I run client work from discovery interviews and UX audits through prototyping, build and handoff. Clients include GO207, Kinovi and AugMap.</p>
+              </li>
+              <li>
+                <span class="xp-when">Jan 2025 – Jul 2025</span>
+                <h4>UI &amp; Graphic Designer <span>(promoted from Design Intern)</span></h4>
+                <p class="xp-org">Admagic.pro · Surat, India</p>
+                <p>Promoted to full time after two months as the sole designer. Built a 50-component Figma design system used across 12 clients.</p>
+              </li>
+              <li>
+                <span class="xp-when">Aug 2023 – Oct 2023</span>
+                <h4>Web Development Intern</h4>
+                <p class="xp-org">CreArt Solutions Pvt. Ltd. · India</p>
+                <p>Interviewed three stakeholders, mapped workflow pain points, and designed React and Django components for a restaurant app tested with five staff.</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="xp-col reveal" style="--rd:.1s">
+            <h3 class="xp-head">Education</h3>
+            <ol class="xp-list">
+              <li>
+                <span class="xp-when">Expected Dec 2027</span>
+                <h4>MS, Computer Science</h4>
+                <p class="xp-org">Northeastern University, Roux Institute · 4.0 GPA</p>
+              </li>
+              <li>
+                <span class="xp-when">2020 – 2024</span>
+                <h4>BE, Information Technology</h4>
+                <p class="xp-org">Gujarat Technological University</p>
+              </li>
+            </ol>
+
+            <h3 class="xp-head">Leadership &amp; certification</h3>
+            <ol class="xp-list">
+              <li>
+                <span class="xp-when">2026 – Present</span>
+                <h4>Event Coordinator</h4>
+                <p class="xp-org">Data Science for Social Good, Northeastern</p>
+              </li>
+              <li>
+                <span class="xp-when">Dec 2026</span>
+                <h4>Forward-Deployed Engineering Certification</h4>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7 · PLAY / ABOUT ME ============ -->
+    <section class="play" id="play">
+      <div class="wrap">
+        <div class="play-head">
+          <span class="sticker play-badge reveal">About me</span>
+          <h2 class="h-display reveal" style="--rd:.05s">Creativity <span class="tone-2">runs free.</span></h2>
+          <p class="reveal" style="--rd:.1s">Things that make me, me. Drag to make a mess, click anything to learn more, or flip on auto layout.</p>
+        </div>
+
+        <div class="playground reveal" style="--rd:.15s">
+          <div class="pg-bar">
+            <div class="sticker pg-tabs" role="tablist">
+              <button type="button" role="tab" class="on" data-set="life" aria-selected="true">Life</button>
+              <button type="button" role="tab" data-set="tools" aria-selected="false">Tools</button>
+            </div>
+            <label class="sticker pg-auto">
+              <span class="pg-auto-ico" aria-hidden="true">▦</span> Auto layout
+              <input type="checkbox" class="pg-toggle" />
+              <span class="pg-switch" aria-hidden="true"><i></i></span>
+            </label>
+          </div>
+          <div class="pg-canvas"></div>
+          <div class="toy-tip" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8 · CONTACT ============ -->
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="ct-top">
+          <div class="ct-copy">
+            <h2 class="h-display reveal">Based in Portland, Maine.<br /><span class="ct-dim">Working with teams across the US, on their time too.</span></h2>
+            <p class="ct-open reveal" style="--rd:.1s"><i></i>Open to product design, UX research &amp; UX engineering internships</p>
+          </div>
+          <div class="clocks reveal" style="--rd:.15s">
+            <div class="clock home" data-tz="America/New_York">
+              <div class="ck-top"><span class="ck-city">Portland</span><span class="ck-cc">US</span></div>
+              <span class="ck-time">--:--</span>
+              <span class="ck-status">home base</span>
+              <span class="ck-day"><i class="ck-work"></i><i class="ck-now"></i></span>
+            </div>
+            <div class="clock" data-tz="America/New_York">
+              <div class="ck-top"><span class="ck-city">Boston</span><span class="ck-cc">US</span></div>
+              <span class="ck-time">--:--</span>
+              <span class="ck-status">Northeastern</span>
+              <span class="ck-day"><i class="ck-work"></i><i class="ck-now"></i></span>
+            </div>
+            <div class="clock" data-tz="America/Los_Angeles">
+              <div class="ck-top"><span class="ck-city">San Francisco</span><span class="ck-cc">US</span></div>
+              <span class="ck-time">--:--</span>
+              <span class="ck-status">tech teams</span>
+              <span class="ck-day"><i class="ck-work"></i><i class="ck-now"></i></span>
+            </div>
+            <div class="clock" data-tz="Asia/Kolkata">
+              <div class="ck-top"><span class="ck-city">Ahmedabad</span><span class="ck-cc">IN</span></div>
+              <span class="ck-time">--:--</span>
+              <span class="ck-status">family</span>
+              <span class="ck-day"><i class="ck-work"></i><i class="ck-now"></i></span>
+            </div>
+            <span class="sticker ck-overlap">✦ whole US online 12:00–18:00 Portland time</span>
+          </div>
+        </div>
+
+        <div class="ct-links reveal">
+          <a class="sticker ct-link" href="https://www.linkedin.com/in/honey-virani" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a class="sticker ct-link" href="mailto:virani.ho@northeastern.edu">Email ↗</a>
+          <a class="sticker ct-link ct-top-btn" href="#top">↑ Back to top</a>
+        </div>
+
+        <div class="wordmark reveal" aria-label="Honey Virani">
+          <span class="wm-mark" aria-hidden="true">✦</span>
+          <span class="wm-line" aria-hidden="true"><span>Honey</span> <span>Virani</span></span>
+        </div>
+      </div>
+
+      <footer class="site-footer">
+        <span>© 2026 Honey Virani</span>
+        <span class="mono">Designed &amp; coded in Portland, Maine</span>
+      </footer>
+    </section>
+  </main>
+
+  <script src="js/main.js?v=13"></script>
+</body>
+</html>

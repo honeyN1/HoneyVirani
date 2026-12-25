@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Hospital Quality Explorer · Case study · Honey Virani</title>
+  <title>Hospital Quality Explorer case study | Honey Virani</title>
   <meta name="description" content="Hospital Quality Explorer: turning public hospital quality data into searchable, comparative dashboards for researchers. A data visualization case study by Honey Virani." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -11,35 +11,44 @@
   <link rel="stylesheet" href="../css/styles.css?v=9" />
   <link rel="stylesheet" href="../css/case.css?v=27" />
   <link rel="stylesheet" href="../css/theme.css?v=22" />
+  <link rel="stylesheet" href="../css/case-journey.css?v=8" />
 </head>
 <body class="case-page case-hq">
 
-  <header class="site-header">
-    <a href="../index.html" class="sticker logo" aria-label="Honey Virani — home">
-      <span class="logo-mark" aria-hidden="true">✦</span>
-      <span>HV</span>
-    </a>
-
-    <nav class="sticker nav" aria-label="Case study">
-      <span class="nav-indicator" aria-hidden="true"></span>
-      <a href="#overview">Overview</a>
-      <a href="#discovery">Discovery</a>
-      <a href="#dashboard">Dashboard</a>
-      <a href="#architecture">Structure</a>
-      <a href="#evolution">Evolution</a>
-    </nav>
-
-    <a class="sticker back" href="../index.html#work">← All work</a>
+  <header class="chrome">
+    <a class="home" href="../index.html#work" aria-label="Back to all work"><b aria-hidden="true">‹</b><span>All work</span></a>
+    <p class="pixel-pill">Hospital Quality Explorer</p>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open case study menu"><span></span></button>
   </header>
+  <nav class="menu" id="menu" aria-label="Case study">
+    <ol>
+      <li><a href="#overview"><i>1</i>Overview</a></li>
+      <li><a href="#discovery"><i>2</i>Discovery</a></li>
+      <li><a href="#dashboard"><i>3</i>Dashboard</a></li>
+      <li><a href="#architecture"><i>4</i>Structure</a></li>
+      <li><a href="#evolution"><i>5</i>Evolution</a></li>
+      <li class="sep"><a href="quord.html"><i>→</i>Next case study</a></li>
+      <li><a href="../index.html#work"><i>‹</i>All work</a></li>
+      <li><a href="../assets/Honey_Virani_Resume.pdf" download><i>↓</i>Resume</a></li>
+    </ol>
+  </nav>
 
   <main>
     <!-- ============ HERO ============ -->
     <section class="cs-hero" id="overview">
+      <img class="cs-bg" src="../assets/nature/waterfall.jpg" alt="" width="1680" height="1120" />
       <div class="wrap">
-        <span class="cs-kicker reveal">Case study · 03 · Data visualization</span>
+        <div class="cs-folder">
+          <div class="tabs">
+            <span class="t1">Case 03</span>
+            <a class="t2" href="../index.html#work">All work</a>
+            <a class="t3" href="quord.html">Next →</a>
+          </div>
+          <div class="cs-folder-body">
+            <i class="cs-burst" aria-hidden="true"></i><i class="cs-burst b2" aria-hidden="true"></i>
         <h1 class="cs-title cs-title-long reveal" style="--rd:.05s">Hospital Quality Explorer</h1>
         <p class="cs-tagline h-display reveal" style="--rd:.1s">Public hospital data,<br /><span class="tone-2">side by side.</span></p>
-        <p class="cs-lede reveal" style="--rd:.15s">A 12-week experiential class project, built with a team and an industry partner, that lets researchers search U.S. hospitals and compare them on public quality data.</p>
+        <p class="cs-lede reveal" style="--rd:.15s">A team project that helps researchers compare U.S. hospitals on public quality data.</p>
 
         <dl class="cs-meta cs-meta-6 reveal" style="--rd:.2s">
           <div><dt>My role</dt><dd>UI &amp; data visualization lead</dd></div>
@@ -50,6 +59,8 @@
           <div><dt>Built for</dt><dd>Researchers &amp; academics</dd></div>
         </dl>
       </div>
+        </div>
+      </div>
     </section>
 
     <!-- ============ 02 CHALLENGE ============ -->
@@ -57,16 +68,16 @@
       <div class="wrap cs-grid">
         <span class="cs-label">01 · Challenge</span>
         <div class="cs-body reveal">
-          <p>Hospitals publicly report how they perform, but having that data doesn't make it easy to read. Hospital Quality Explorer turns it into <b>searchable, comparative dashboards</b> for researchers and academics.</p>
+          <p>Hospitals report how they perform, but the data is <b>hard to read</b>.</p>
           <blockquote class="cs-quote">The data exists. <span class="tone-2">The comparison doesn't.</span></blockquote>
-          <p>The data is spread across many fields, reporting periods and indicators. The goal was to make it easier to explore <b>without losing its depth</b>.</p>
+          <p>The goal: easier to explore, <b>without losing depth</b>.</p>
         </div>
       </div>
       <div class="wrap">
         <ul class="hq-pains reveal">
-          <li><span class="hq-pain-ico">⋮⋮</span><b>Multidimensional datasets</b><p>Many fields, many indicators, many periods.</p></li>
-          <li><span class="hq-pain-ico">≠</span><b>Inconsistent naming</b><p>The same measure, labeled differently across reporting periods.</p></li>
-          <li><span class="hq-pain-ico">⇆</span><b>Hard to compare</b><p>No easy way to put hospitals side by side.</p></li>
+          <li><span class="hq-pain-ico">⋮⋮</span><b>Multidimensional datasets</b><p>Many fields, indicators and periods.</p></li>
+          <li><span class="hq-pain-ico">≠</span><b>Inconsistent naming</b><p>One measure, different labels over time.</p></li>
+          <li><span class="hq-pain-ico">⇆</span><b>Hard to compare</b><p>No easy side-by-side view.</p></li>
         </ul>
       </div>
     </section>
@@ -76,13 +87,12 @@
       <div class="wrap cs-grid">
         <span class="cs-label">02 · Constraints</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">Twelve weeks, <span class="tone-2">public data and a team.</span></h2>
-          <p>The data, the timeline and the team shaped the interface as much as the research needs did.</p>
+          <h2 class="h-display">Twelve weeks, <span class="tone-2">public data, a team.</span></h2>
           <div class="ca">
             <div class="ca-col">
               <h3>Constraints</h3>
               <ul>
-                <li><b>A 12-week timeline</b><span>Design and build had to fit one project cycle.</span></li><li><b>Inconsistent public data</b><span>The same measure could carry different names across reporting periods.</span></li><li><b>Two kinds of users</b><span>Researchers explore the data; administrators manage access to it.</span></li>
+                <li><b>A 12-week timeline</b><span>Design and build in one cycle.</span></li><li><b>Two kinds of users</b><span>Researchers explore; administrators manage access.</span></li>
               </ul>
             </div>
           </div>
@@ -96,7 +106,7 @@
         <span class="cs-label">03 · Hospital discovery</span>
         <div class="cs-body reveal">
           <h2 class="h-display">Three views, <span class="tone-2">three ways of looking.</span></h2>
-          <p>The same data in three views, each for a different way of searching. Switch between them:</p>
+          <p>Switch between them:</p>
         </div>
       </div>
       <div class="wrap">
@@ -120,7 +130,7 @@
             <img src="../assets/hqe/discovery-map.jpg" width="1534" height="686" loading="lazy" alt="Map view in the built application: hospitals shown as pins on a map next to the filter sidebar" />
           </figure>
         </div>
-        <p class="cs-caption">Card and list: Figma designs. Map: a frame from the screencast of the built application. Click to enlarge.</p>
+        <p class="cs-caption">Card and list: Figma designs. Map: the built app. Click to enlarge.</p>
       </div>
     </section>
 
@@ -130,24 +140,23 @@
         <span class="cs-label">04 · Clinical dashboard</span>
         <div class="cs-body reveal">
           <h2 class="h-display">Summary on top, <span class="tone-2">detail on click.</span></h2>
-          <p>Researchers start with the summary and click into the detail.</p>
         </div>
       </div>
       <div class="wrap">
         <figure class="shot hq-shot reveal">
           <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>clinical quality dashboard</span></div>
           <img src="../assets/hqe/clinical-dashboard.jpg" width="1024" height="889" loading="lazy" alt="Clinical Quality Dashboard: KPI cards for total hospitals, average rating, 5-star facilities and bed capacity; a bar chart of quality metrics by region; a facility-type donut chart; a list of top performing facilities; and a facility distribution map panel" />
-          <figcaption>KPIs on top, comparison in the middle, ranking and geography below: summary first, detail on demand.</figcaption>
+          <figcaption>KPIs on top, comparison in the middle, ranking and geography below.</figcaption>
         </figure>
 
-        <h3 class="hq-sub reveal">Why each chart type</h3>
+        <h3 class="hq-sub reveal">Why each chart</h3>
         <div class="hq-why">
-          <article class="hq-why-card reveal"><div class="hq-glyph g-kpi"><i></i><i></i></div><b>KPI cards</b><p>Immediate performance overview</p></article>
-          <article class="hq-why-card reveal" style="--rd:.05s"><div class="hq-glyph g-bars"><i style="--h:60%"></i><i style="--h:85%"></i><i style="--h:45%"></i><i style="--h:70%"></i></div><b>Bar charts</b><p>Compare regional performance</p></article>
-          <article class="hq-why-card reveal" style="--rd:.1s"><div class="hq-glyph g-donut"></div><b>Donut charts</b><p>Understand facility distribution</p></article>
-          <article class="hq-why-card reveal" style="--rd:.15s"><div class="hq-glyph g-rank"><i style="--w:90%"></i><i style="--w:72%"></i><i style="--w:55%"></i></div><b>Ranked lists</b><p>Identify top-performing facilities</p></article>
-          <article class="hq-why-card reveal" style="--rd:.2s"><div class="hq-glyph g-map"><i style="--x:30%;--y:40%"></i><i style="--x:65%;--y:30%"></i><i style="--x:50%;--y:70%"></i></div><b>Maps</b><p>Explore geographic patterns</p></article>
-          <article class="hq-why-card reveal" style="--rd:.25s"><div class="hq-glyph g-table"><i></i><i></i><i></i></div><b>Comparative tables</b><p>Examine multiple hospital metrics</p></article>
+          <article class="hq-why-card reveal"><div class="hq-glyph g-kpi"><i></i><i></i></div><b>KPI cards</b><p>Performance at a glance</p></article>
+          <article class="hq-why-card reveal" style="--rd:.05s"><div class="hq-glyph g-bars"><i style="--h:60%"></i><i style="--h:85%"></i><i style="--h:45%"></i><i style="--h:70%"></i></div><b>Bar charts</b><p>Compare regions</p></article>
+          <article class="hq-why-card reveal" style="--rd:.1s"><div class="hq-glyph g-donut"></div><b>Donut charts</b><p>Facility mix</p></article>
+          <article class="hq-why-card reveal" style="--rd:.15s"><div class="hq-glyph g-rank"><i style="--w:90%"></i><i style="--w:72%"></i><i style="--w:55%"></i></div><b>Ranked lists</b><p>Top performers</p></article>
+          <article class="hq-why-card reveal" style="--rd:.2s"><div class="hq-glyph g-map"><i style="--x:30%;--y:40%"></i><i style="--x:65%;--y:30%"></i><i style="--x:50%;--y:70%"></i></div><b>Maps</b><p>Geographic patterns</p></article>
+          <article class="hq-why-card reveal" style="--rd:.25s"><div class="hq-glyph g-table"><i></i><i></i><i></i></div><b>Comparative tables</b><p>Many metrics side by side</p></article>
         </div>
       </div>
     </section>
@@ -157,8 +166,7 @@
       <div class="wrap cs-grid">
         <span class="cs-label">05 · Information architecture</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">One platform, <span class="tone-2">clearly divided.</span></h2>
-          <p>After authentication, the product splits by role, so each person only sees the structure that matches their work.</p>
+          <h2 class="h-display">One platform, <span class="tone-2">two roles.</span></h2>
         </div>
       </div>
       <div class="wrap">
@@ -197,31 +205,31 @@
         <span class="cs-label">06 · How it evolved</span>
         <div class="cs-body reveal">
           <h2 class="h-display">From Figma <span class="tone-2">to a working application.</span></h2>
-          <p>The explorer moved from Figma designs to a working application, with D3.js charts and Django and Flask behind it. I built most of the front end: the journey from signing in to search, the three discovery views and the admin dashboard. We delivered the working application at the end of the class.</p>
+          <p>I built most of the front end: sign-in to search, the three discovery views and the admin dashboard. We delivered it at the end of the class.</p>
           <ol class="evo wide" style="--n:3">
             <li class="evo-step">
               <figure class="evo-shot"><img src="../assets/hqe/discovery-card.jpg" alt="Figma design of hospital discovery: card view with an Ask box for plain-language search, filters and three hospital cards" loading="lazy" /></figure>
               <span class="evo-stage">Figma design</span>
-              <h3>Hospital discovery as cards, a list and a map.</h3>
-              <p>Showing safety, patient experience and mortality on each card let people compare hospitals at a glance, without opening each one.</p>
+              <h3>Cards, a list and a map.</h3>
+              <p>Safety, patient experience and mortality on every card.</p>
             </li>
             <li class="evo-step">
               <figure class="evo-shot"><img src="../assets/hqe/built-search.jpg" alt="Built app: Find Your Hospital with a name or city search, a State field and a Search Hospitals button above four hospital cards" loading="lazy" /></figure>
               <span class="evo-stage">Iteration</span>
               <h3>The AI search box came out.</h3>
-              <p>The Figma design had an "Ask" box for plain-language questions. The CMS data didn't support it, so the build uses search by name, city and state.</p>
+              <p>The CMS data couldn't support the "Ask" box, so the build searches by name, city and state.</p>
             </li>
             <li class="evo-step">
               <figure class="evo-shot"><img src="../assets/hqe/discovery-map.jpg" alt="Built app: map view with hospital pins and facility type filters" loading="lazy" /></figure>
               <span class="evo-stage">Built</span>
               <h3>The working application.</h3>
-              <p>Dashboards, search across card, list and map views, and user management.</p>
+              <p>Dashboards, three search views and user management.</p>
             </li>
           </ol>
           <figure class="shot hq-video">
           <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>screencast · the built application</span></div>
           <video src="../assets/hqe/screencast.mp4" poster="../assets/hqe/screencast-poster.jpg" muted loop playsinline controls preload="metadata" aria-label="Screencast walking through the built application: user management, the clinical dashboard, hospital search in card, list and map views"></video>
-          <figcaption>Walkthrough of the built application: dashboards, search across card, list and map, and user management.</figcaption>
+          <figcaption>Walkthrough of the built application.</figcaption>
         </figure>
         </div>
       </div>
@@ -233,12 +241,11 @@
         <span class="cs-label">07 · AI in my process</span>
         <div class="cs-body reveal">
           <h2 class="h-display">How I used AI <span class="tone-2">along the way.</span></h2>
-          <p>Where AI sped up the work, and where my own judgment had to take over.</p>
           <div class="aip-wrap">
             <table class="aip">
               <thead><tr><th>Stage</th><th>Tool</th><th>What I used it for</th><th>What I kept or changed</th></tr></thead>
               <tbody>
-                <tr><td>Build</td><td>Cursor</td><td>Implementing parts of the front end, like the map view.</td><td>I worked from my Figma designs and reviewed what it wrote.</td></tr>
+                <tr><td>Build</td><td>Cursor</td><td>Front-end parts, like the map view.</td><td>Worked from my Figma designs; reviewed its code.</td></tr>
               </tbody>
             </table>
           </div>
@@ -250,10 +257,10 @@
     <section class="cs-sec cs-reflect">
       <div class="wrap">
         <span class="cs-label">08 · Reflection</span>
-        <blockquote class="cs-big-quote reveal">The hardest part was the data itself. <span class="tone-2">One measure could go by different names across reporting periods, and a comparison only works once those match.</span></blockquote>
-        <p class="am-reflect reveal">Next time I'd want to watch researchers use the explorer, to see which comparisons they reach for first.</p>
+        <blockquote class="cs-big-quote reveal">The hardest part was the data itself. <span class="tone-2">Comparing only works once every measure's names match.</span></blockquote>
+        <p class="am-reflect reveal">Next time, I'd watch researchers use it to see which comparisons they reach for first.</p>
         <div class="cs-skills reveal">
-          <span>Research-oriented design</span><span>Healthcare UX</span><span>Data visualization</span><span>Dashboard design</span><span>Information architecture</span><span>Interaction design</span><span>Data-driven interfaces</span><span>Figma</span><span>D3.js</span><span>Django</span><span>Flask</span><span>Front-end development</span><span>Cross-functional collaboration</span>
+          <span>Data visualization</span><span>Dashboard design</span><span>Information architecture</span><span>Healthcare UX</span><span>D3.js</span><span>Front-end development</span>
         </div>
       </div>
     </section>
@@ -267,21 +274,25 @@
           <span class="next-line">A marketplace where labs trade research data for credits.</span>
           <span class="next-go" aria-hidden="true">→</span>
         </a>
-        <a class="sticker back back-bottom" href="../index.html#work">← Back to all work</a>
       </div>
     </section>
   </main>
 
-  <footer class="cs-footer">
-    <div class="wrap cs-footer-in">
-      <span>© 2026 Honey Virani</span>
-      <span class="cs-footer-links">
-        <a href="https://www.linkedin.com/in/honey-virani" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="mailto:virani.ho@northeastern.edu">virani.ho@northeastern.edu</a>
-      </span>
+  <footer class="cs-footer cj-foot">
+    <img class="cs-bg" src="../assets/nature/leaf.jpg" alt="" width="1680" height="945" loading="lazy" />
+    <div class="cj-foot-in">
+      <h2>Let's talk</h2>
+      <p>Open to Summer 2027 internships in product design, UX research and UX engineering.</p>
+      <div class="cj-links">
+        <a class="cj-btn" href="mailto:virani.ho@northeastern.edu">Email me</a>
+        <a class="cj-btn ghost" href="https://www.linkedin.com/in/honey-virani" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="cj-btn ghost" href="../assets/Honey_Virani_Resume.pdf" download>Resume ↓</a>
+      </div>
+      <div class="cj-legal"><span>© 2026 Honey Virani</span><span>Designed &amp; coded in Portland, Maine</span></div>
     </div>
   </footer>
 
   <script src="../js/case.js?v=10"></script>
+  <script src="../js/case-chrome.js?v=1"></script>
 </body>
 </html>

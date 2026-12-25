@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>GO207 · Case study · Honey Virani</title>
+  <title>GO207 case study | Honey Virani</title>
   <meta name="description" content="GO207: one place to find local arts and culture events across Maine, built for the nonprofit CAM Cultural. Case study by Honey Virani." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -11,35 +11,48 @@
   <link rel="stylesheet" href="../css/styles.css?v=9" />
   <link rel="stylesheet" href="../css/case.css?v=27" />
   <link rel="stylesheet" href="../css/theme.css?v=22" />
+  <link rel="stylesheet" href="../css/case-journey.css?v=8" />
 </head>
 <body class="case-page">
 
-  <header class="site-header">
-    <a href="../index.html" class="sticker logo" aria-label="Honey Virani — home">
-      <span class="logo-mark" aria-hidden="true">✦</span>
-      <span>HV</span>
-    </a>
-
-    <nav class="sticker nav" aria-label="Case study">
-      <span class="nav-indicator" aria-hidden="true"></span>
-      <a href="#overview">Overview</a>
-      <a href="#research">Research</a>
-      <a href="#design">Design</a>
-      <a href="#outcome">Outcome</a>
-      <a href="#evolution">Evolution</a>
-    </nav>
-
-    <a class="sticker back" href="../index.html#work">← All work</a>
+  <header class="chrome">
+    <a class="home" href="../index.html#work" aria-label="Back to all work"><b aria-hidden="true">‹</b><span>All work</span></a>
+    <p class="pixel-pill">GO207</p>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open case study menu"><span></span></button>
   </header>
+  <nav class="menu" id="menu" aria-label="Case study">
+    <ol>
+      <li><a href="#overview"><i>1</i>Overview</a></li>
+      <li><a href="#problem"><i>2</i>Problem</a></li>
+      <li><a href="#research"><i>3</i>Research</a></li>
+      <li><a href="#structure"><i>4</i>Structure</a></li>
+      <li><a href="#design"><i>5</i>Design</a></li>
+      <li><a href="#build"><i>6</i>Build</a></li>
+      <li><a href="#dashboard"><i>7</i>Dashboard</a></li>
+      <li><a href="#outcome"><i>8</i>Outcome</a></li>
+      <li><a href="#reflection"><i>9</i>Reflection</a></li>
+      <li class="sep"><a href="augmap.html"><i>→</i>Next case study</a></li>
+      <li><a href="../index.html#work"><i>‹</i>All work</a></li>
+      <li><a href="../assets/Honey_Virani_Resume.pdf" download><i>↓</i>Resume</a></li>
+    </ol>
+  </nav>
 
   <main>
     <!-- ============ HERO ============ -->
     <section class="cs-hero" id="overview">
+      <img class="cs-bg" src="../assets/nature/meadow.jpg" alt="" width="1680" height="1095" />
       <div class="wrap">
-        <span class="cs-kicker reveal">Case study · 01</span>
+        <div class="cs-folder">
+          <div class="tabs">
+            <span class="t1">Case 01</span>
+            <a class="t2" href="../index.html#work">All work</a>
+            <a class="t3" href="augmap.html">Next →</a>
+          </div>
+          <div class="cs-folder-body">
+            <i class="cs-burst" aria-hidden="true"></i><i class="cs-burst b2" aria-hidden="true"></i>
         <h1 class="cs-title reveal" style="--rd:.05s">GO207</h1>
         <p class="cs-tagline h-display reveal" style="--rd:.1s">Discover local.<br /><span class="tone-2">Connect through culture.</span></p>
-        <p class="cs-lede reveal" style="--rd:.15s">One place to find local arts and culture events across Maine, with AI sorting the listings and a dashboard that shows a nonprofit how its community shows up.</p>
+        <p class="cs-lede reveal" style="--rd:.15s">One place to find local arts and culture events across Maine.</p>
 
         <dl class="cs-meta reveal" style="--rd:.2s">
           <div><dt>Client</dt><dd>CAM Cultural</dd></div>
@@ -49,118 +62,181 @@
           <div><dt>Status</dt><dd><span class="status-pill"><i></i>Final testing</span></dd></div>
         </dl>
       </div>
+        </div>
+      </div>
 
-      <!-- hero visual: event discovery mock -->
+    </section>
+
+    <section class="cs-hero-shot">
       <div class="wrap">
-        <figure class="shot shot-hero reveal" style="--rd:.25s">
+        <figure class="shot shot-hero">
           <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>go207 · home</span></div>
           <img src="../assets/go207/home-hero.webp" width="2000" height="1201" alt="GO207 homepage: the GO207 wordmark with clapping hands, the line 'From headliners to hidden gems, your guide to creativity and community in Maine' and an Explore Events button" />
         </figure>
-        <p class="cs-caption">Homepage, final testing build. Click any screenshot to enlarge.</p>
+        <p class="cs-caption">Homepage, final testing build.</p>
       </div>
     </section>
 
-    <!-- ============ 02 CHALLENGE ============ -->
-    <section class="cs-sec">
+    <!-- ============ 01 PROBLEM ============ -->
+    <section class="cs-sec" id="problem">
       <div class="wrap cs-grid">
-        <span class="cs-label">01 · Challenge</span>
+        <span class="cs-label">01 · Problem</span>
         <div class="cs-body reveal">
-          <p>CAM Cultural is a Maine nonprofit that supports local arts and culture. Maine's cultural events were scattered, so the founder asked for one place to find them.</p>
-          <blockquote class="cs-quote">“How might we make local events easier to find, and show a small nonprofit how people engage with them?”</blockquote>
-          <p>So the product had to serve <b>two different audiences</b>, feel <b>locally relevant</b>, and stay <b>manageable for an organization without a technical team</b>.</p>
+          <h2 class="h-display">One home for Maine's <span class="tone-2">scattered events.</span></h2>
+          <p>Maine's cultural events were spread across many sites. CAM Cultural, a local arts nonprofit, wanted one place for them, plus a way to see how people engage.</p>
+          <ol class="g-cons" aria-label="Constraints">
+            <li><b>No tech team after handover</b><span>The team already knew Squarespace, so we built on it.</span></li>
+            <li><b>Messy event listings</b><span>Many sources and formats, so categorizing had to be automated.</span></li>
+            <li><b>Two audiences, one product</b><span>Residents find events. CAM Cultural sees engagement.</span></li>
+          </ol>
         </div>
       </div>
     </section>
 
-        <!-- ============ CONSTRAINTS & ASSUMPTIONS ============ -->
-    <section class="cs-sec" id="constraints">
+    <!-- ============ 02 RESEARCH ============ -->
+    <section class="cs-sec" id="research">
       <div class="wrap cs-grid">
-        <span class="cs-label">02 · Constraints</span>
+        <span class="cs-label">02 · Research</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">What we had to <span class="tone-2">work within.</span></h2>
-          <p>GO207 was shaped as much by the organization behind it as by the people using it.</p>
-          <div class="ca">
-            <div class="ca-col">
-              <h3>Constraints</h3>
-              <ul>
-                <li><b>No technical team after handover</b><span>The founder and her team already knew Squarespace and needed to keep making changes on their own, so we built on it.</span></li><li><b>Messy event listings</b><span>Events arrive from different sources in inconsistent formats, which is why categorization had to be automated.</span></li><li><b>Two audiences, one product</b><span>Residents need to find events. CAM Cultural needs to see engagement across the state.</span></li>
-              </ul>
+          <h2 class="h-display">Three priorities <span class="tone-2">from founder meetings.</span></h2>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="prio">
+          <article class="prio-card reveal"><span class="prio-ico">⌂</span><h3>Community first</h3><p>For locals, not another tourism site.</p></article>
+          <article class="prio-card reveal" style="--rd:.08s"><span class="prio-ico">◔</span><h3>Useful insights</h3><p>Trends, seasonal activity and engagement, beside the listings.</p></article>
+          <article class="prio-card reveal" style="--rd:.16s"><span class="prio-ico">⚿</span><h3>Long-term independence</h3><p>Easy for the organization to run after handover.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STRUCTURE / USER FLOW ============ -->
+    <section class="cs-sec" id="structure">
+      <div class="wrap cs-grid">
+        <span class="cs-label">03 · Structure</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">Two paths, <span class="tone-2">one home page.</span></h2>
+          <p>Residents come to find events. Organizations and local businesses come for the data behind them.</p>
+        </div>
+      </div>
+      <div class="wrap">
+        <div class="gf reveal" role="group" aria-label="GO207 user flow">
+          <div class="gf-home"><span>Home page</span></div>
+          <div class="gf-lanes">
+            <div class="gf-lane gf-find">
+              <p class="gf-who">Residents</p>
+              <ol class="gf-steps">
+                <li class="gf-step gf-start">Find events</li>
+                <li class="gf-step">Search or browse</li>
+                <li class="gf-step">Filter by category, place, date</li>
+                <li class="gf-step gf-end">Event details</li>
+              </ol>
+            </div>
+            <div class="gf-lane gf-list">
+              <p class="gf-who">Organizations</p>
+              <ol class="gf-steps">
+                <li class="gf-step gf-start">Data dashboard</li>
+                <li class="gf-step gf-split">
+                  <div class="gf-view"><b>View 1 · Event insights</b><span>Which events work best by season, day and time</span></div>
+                  <div class="gf-view"><b>View 2 · Platform engagement</b><span>How people use GO207, like the most-searched keywords</span></div>
+                </li>
+                <li class="gf-step gf-end">Plan what to host, and when</li>
+              </ol>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ 04 DISCOVERY ============ -->
-    <section class="cs-sec" id="research">
-      <div class="wrap cs-grid">
-        <span class="cs-label">03 · Discovery</span>
-        <div class="cs-body reveal">
-          <h2 class="h-display">Three priorities <span class="tone-2">came out of research.</span></h2>
-          <p>Stakeholder interviews and weekly meetings with the founder clarified the mission, the expectations and the operational limits.</p>
-        </div>
-      </div>
-      <div class="wrap">
-        <div class="prio">
-          <article class="prio-card reveal"><span class="prio-ico">⌂</span><h3>Community first</h3><p>Serve Maine's local communities, not look like another tourism website.</p></article>
-          <article class="prio-card reveal" style="--rd:.08s"><span class="prio-ico">◔</span><h3>Useful insights</h3><p>See cultural trends, seasonal activity and engagement, alongside the listings.</p></article>
-          <article class="prio-card reveal" style="--rd:.16s"><span class="prio-ico">⚿</span><h3>Long-term independence</h3><p>Maintainable by the organization after handover, with no dedicated tech team.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 06 LOCALS NOT TOURISTS ============ -->
+    <!-- ============ 04 DESIGN ============ -->
     <section class="cs-sec" id="design">
       <div class="wrap cs-grid">
-        <span class="cs-label">04 · Visual direction</span>
+        <span class="cs-label">04 · Design</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">Designed for locals, <span class="tone-2">not tourists.</span></h2>
-          <p>Instead of the promotional imagery and destination layouts of tourism sites, I set a minimal, event-first direction: a familiar community resource where events stay the focus.</p>
+          <h2 class="h-display">From a tourism look <span class="tone-2">to a site for locals.</span></h2>
+          <ol class="evo" style="--n:4">
+            <li class="evo-step">
+              <figure class="evo-shot"><img src="../assets/go207/v1-figma-home.jpg?v=2" alt="First GO207 homepage design in Figma: a dark concert photo with the serif headline Maine runs on creativity" loading="lazy" /></figure>
+              <span class="evo-stage">Start</span>
+              <h3>A photo-led Figma draft.</h3>
+              <p>Dark photography, a serif headline, and accounts for saved events and a local feed.</p>
+            </li>
+            <li class="evo-step">
+              <figure class="evo-shot"><img src="../assets/go207/v1-why-maine.jpg" alt="The Why Maine? section of the first design, with Live Music, Arts and Culture, and Trails and Coast cards" loading="lazy" /></figure>
+              <span class="evo-stage">Feedback</span>
+              <h3>It read like a tourism site.</h3>
+              <p>Weekly founder feedback: GO207 is for people who live here. Accounts were cut too.</p>
+            </li>
+            <li class="evo-step">
+              <figure class="evo-shot fit"><img src="../assets/go207/logo-wordmark.jpg" alt="GO207 wordmark in coral and navy with teal clapping hands" loading="lazy" /></figure>
+              <span class="evo-stage">New logo</span>
+              <h3>A logo to build around.</h3>
+              <p>I designed the clapping-hands mark. The homepage was redesigned around it.</p>
+            </li>
+            <li class="evo-step">
+              <figure class="evo-shot"><img src="../assets/go207/home-hero.webp" alt="GO207 homepage in final testing" loading="lazy" /></figure>
+              <span class="evo-stage">Final testing</span>
+              <h3>An event-first homepage.</h3>
+              <p>Lighter, led by the logo, with AI-tagged category rows.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05 DESIGN SYSTEM ============ -->
+    <section class="cs-sec" id="system">
+      <div class="wrap cs-grid">
+        <span class="cs-label">05 · Design system</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">One look, <span class="tone-2">reused on every page.</span></h2>
         </div>
       </div>
       <div class="wrap">
-        <div class="versus reveal">
-          <div class="vs-panel vs-no">
-            <span class="vs-badge">✕ Tourism-style</span>
-            <div class="vs-hero">EXPLORE<br />VACATIONLAND</div>
-            <div class="vs-promo">Book your getaway — 20% off</div>
-            <div class="vs-lines"><i></i><i></i></div>
-            <p class="vs-note">Events buried below the fold</p>
+        <div class="g-sys">
+          <div class="gk reveal">
+            <div class="gk-col">
+              <p class="gk-h">Palette</p>
+              <ul class="gk-swatches">
+                <li style="--c:#000000"><i></i><span>#000000</span></li>
+                <li style="--c:#ffffff"><i></i><span>#FFFFFF</span></li>
+                <li style="--c:#fcf9f5"><i></i><span>#FCF9F5</span></li>
+                <li style="--c:#fff5e0"><i></i><span>#FFF5E0</span></li>
+                <li style="--c:#d3ebf1"><i></i><span>#D3EBF1</span></li>
+                <li style="--c:#479faf"><i></i><span>#479FAF</span></li>
+                <li style="--c:#006576"><i></i><span>#006576</span></li>
+                <li style="--c:#981505"><i></i><span>#981505</span></li>
+              </ul>
+            </div>
+            <div class="gk-col">
+              <p class="gk-h">Components</p>
+              <div class="gk-parts" aria-hidden="true">
+                <span class="gk-btn gk-teal">Learn more →</span>
+                <span class="gk-btn gk-red">Explore more →</span>
+                <span class="gk-btn gk-line">Explore events →</span>
+                <span class="gk-chip">All</span>
+                <span class="gk-chip on">Music</span>
+                <span class="gk-heart"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.9 5 6.4 5c2.1 0 3.6 1.2 4.4 2.5h2.4C14 6.2 15.5 5 17.6 5c3.5 0 5.5 3.6 4 6.9C19.5 16.4 12 21 12 21z"/></svg></span>
+                <span class="gk-heart on"><svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.1C.9 8.6 2.9 5 6.4 5c2.1 0 3.6 1.2 4.4 2.5h2.4C14 6.2 15.5 5 17.6 5c3.5 0 5.5 3.6 4 6.9C19.5 16.4 12 21 12 21z"/></svg></span>
+              </div>
+              <p class="gk-note">Buttons, filter chips and a save toggle, reused on every page.</p>
+            </div>
           </div>
-          <div class="vs-panel vs-yes">
-            <span class="vs-badge">✓ GO207: event-first</span>
-            <div class="vs-chips"><span class="on">This weekend</span><span>Near me</span><span>Music</span></div>
-            <div class="vs-ev"><b>Live jazz on the waterfront</b><span>Sat · Portland</span></div>
-            <div class="vs-ev"><b>Open studio night</b><span>Fri · Biddeford</span></div>
-            <div class="vs-ev"><b>Community contra dance</b><span>Sat · Brunswick</span></div>
-          </div>
-        </div>
-        <ul class="principles-list reveal">
-          <li>Clear information hierarchy</li><li>Minimal visual distraction</li><li>Consistent event cards</li>
-          <li>Accessible navigation</li><li>Intuitive discovery</li><li>Community-oriented identity</li>
-        </ul>
-        <div class="shots shots-design">
-          <figure class="shot reveal">
-            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>go207 · welcome</span></div>
-            <img src="../assets/go207/welcome.webp" width="2000" height="1196" loading="lazy" alt="GO207 welcome section: a short paragraph about storytelling in breweries, dancing in grange halls and concerts at the library, next to a photo of a packed community event, with rows of upcoming workshops below" />
-            <figcaption>Copy and photography about real Maine places and gatherings, not destinations.</figcaption>
-          </figure>
           <figure class="shot shot-card reveal" style="--rd:.1s">
             <img src="../assets/go207/event-card.webp" width="1054" height="1134" loading="lazy" alt="A GO207 event card: category tag, save heart, a yellow date badge, event title, day, address, host and an Event details link" />
-            <figcaption>One consistent event card: category, date badge, when, where, who's hosting.</figcaption>
+            <figcaption>The event card: category, date, place, host.</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-    <!-- ============ 09 PROTOTYPE → PRODUCT ============ -->
-    <section class="cs-sec">
+    <!-- ============ 06 BUILD ============ -->
+    <section class="cs-sec" id="build">
       <div class="wrap cs-grid">
-        <span class="cs-label">05 · Build</span>
+        <span class="cs-label">06 · Build</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">From prototype <span class="tone-2">to a working product.</span></h2>
-          <p>I turned requirements into interface designs and interactive prototypes, then built the front end: event cards and filters by location, date, category and format.</p>
-          <p>Sorting events from across Maine by hand would take hours every week, so our team connected <b>Google's Gemini API</b> to categorize them automatically. The API key and prompts stay confidential.</p>
+          <h2 class="h-display">From prototype <span class="tone-2">to working product.</span></h2>
+          <p>I designed the prototypes, then built the front end: event cards plus filters for location, date, category and format. Our team connected <b>Google's Gemini API</b> to categorize events automatically.</p>
         </div>
       </div>
       <div class="wrap">
@@ -168,110 +244,89 @@
         <figure class="shot reveal">
           <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>go207 · find events</span></div>
           <img src="../assets/go207/find-events.webp" width="2000" height="1201" loading="lazy" alt="GO207 Find Events page: a search bar, dropdown filters for category, subcategory, type, city, county, month and date, quick category chips, and a grid of event cards" />
-          <figcaption>Find Events: search, seven filters and one-tap category chips. The categories are the ones the AI pipeline assigns.</figcaption>
+          <figcaption>Find Events: search, seven filters, AI-tagged categories.</figcaption>
         </figure>
         <figure class="shot reveal" style="--rd:.1s">
           <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>go207 · curated rows</span></div>
           <img src="../assets/go207/workshops.webp" width="2000" height="1132" loading="lazy" alt="GO207 homepage rows titled Upcoming workshops and Arts and crafts, each with five event cards and an Explore More button" />
-          <figcaption>Category rows on the homepage, filled automatically from the categorized event data.</figcaption>
+          <figcaption>Homepage rows, filled from the categorized event data.</figcaption>
         </figure>
-        </div>
-        <p class="demo-intro">Try a simplified version of the filtering yourself:</p>
-        <div class="demo reveal">
-          <div class="demo-bar">
-            <div class="demo-group" data-key="cat">
-              <button type="button" class="on" data-v="all">All</button>
-              <button type="button" data-v="music">Music</button>
-              <button type="button" data-v="art">Art</button>
-              <button type="button" data-v="outdoors">Outdoors</button>
-              <button type="button" data-v="family">Family</button>
-            </div>
-            <div class="demo-group" data-key="fmt">
-              <button type="button" class="on" data-v="all">Any format</button>
-              <button type="button" data-v="in-person">In person</button>
-              <button type="button" data-v="online">Online</button>
-            </div>
-          </div>
-          <p class="demo-count" aria-live="polite"></p>
-          <div class="demo-grid">
-            <article class="ev" data-cat="music" data-fmt="in-person"><span class="ev-cat" style="--c:#dfe3ff">Music</span><b>Live jazz on the waterfront</b><span>Sat · Portland · In person</span></article>
-            <article class="ev" data-cat="art" data-fmt="in-person"><span class="ev-cat" style="--c:#ffe0ef">Art</span><b>Open studio night</b><span>Fri · Biddeford · In person</span></article>
-            <article class="ev" data-cat="family" data-fmt="in-person"><span class="ev-cat" style="--c:#e6f4ff">Family</span><b>Community contra dance</b><span>Sat · Brunswick · In person</span></article>
-            <article class="ev" data-cat="outdoors" data-fmt="in-person"><span class="ev-cat" style="--c:#e9f9cf">Outdoors</span><b>Guided coastal walk</b><span>Sun · Cape Elizabeth · In person</span></article>
-            <article class="ev" data-cat="art" data-fmt="online"><span class="ev-cat" style="--c:#ffe0ef">Art</span><b>Virtual gallery tour</b><span>Wed · Online</span></article>
-            <article class="ev" data-cat="music" data-fmt="online"><span class="ev-cat" style="--c:#dfe3ff">Music</span><b>Folk night livestream</b><span>Thu · Online</span></article>
-            <article class="ev" data-cat="family" data-fmt="in-person"><span class="ev-cat" style="--c:#e6f4ff">Family</span><b>Story hour at the library</b><span>Sat · Lewiston · In person</span></article>
-            <article class="ev" data-cat="outdoors" data-fmt="in-person"><span class="ev-cat" style="--c:#e9f9cf">Outdoors</span><b>Farmers' market morning</b><span>Sat · Portland · In person</span></article>
-          </div>
-          <span class="demo-note">sample events</span>
+        <figure class="shot reveal">
+          <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>go207 · about</span></div>
+          <img src="../assets/go207/about.webp" width="2000" height="1199" loading="lazy" alt="GO207 About page: the headline 'Maine runs on creativity' over a red curtain with performer silhouettes, followed by a 'Why it matters?' section" />
+          <figcaption>About: the mission in one line.</figcaption>
+        </figure>
+        <figure class="shot reveal" style="--rd:.1s">
+          <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>go207 · explore more</span></div>
+          <img src="../assets/go207/explore-more.webp" width="2000" height="1202" loading="lazy" alt="GO207 Explore More page: a list of other cultural calendars across Maine, grouped into Statewide, Southern and Central cards" />
+          <figcaption>Explore More: links to other Maine cultural calendars.</figcaption>
+        </figure>
         </div>
       </div>
     </section>
 
-    <!-- ============ 11 OUTCOME ============ -->
-    <section class="cs-sec" id="outcome">
+    <!-- ============ 07 DATA DASHBOARD ============ -->
+    <section class="cs-sec" id="dashboard">
       <div class="wrap cs-grid">
-        <span class="cs-label">06 · Outcome</span>
+        <span class="cs-label">07 · Data dashboard</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">In final testing, <span class="tone-2">with a founder on board.</span></h2>
-          <p>GO207 is currently in final testing. The founder responded positively to:</p>
-          <ul class="ticks">
-            <li>The minimal, event-focused visual direction</li>
-            <li>The discovery experience built around real local events</li>
-            <li>The proposed engagement analytics</li>
-            <li><b>Shareable reports</b>, especially, as a way to share what's working with local business owners</li>
-          </ul>
+          <h2 class="h-display">Data for organizations, <span class="tone-2">in two views.</span></h2>
+          <p>Organizations and local businesses filter by category, place and time, then download the results as CSV or PDF.</p>
         </div>
       </div>
       <div class="wrap">
+        <h3 class="g-dash-h"><span>View 1</span>Event insights: which events work best by season, day and time</h3>
         <div class="shots shots-pair">
           <figure class="shot reveal">
-            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>go207 · about</span></div>
-            <img src="../assets/go207/about.webp" width="2000" height="1199" loading="lazy" alt="GO207 About page: the headline 'Maine runs on creativity' over a red curtain with performer silhouettes, followed by a 'Why it matters?' section" />
-            <figcaption>About: the mission in one line, for residents and partners.</figcaption>
+            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>dashboard · cultural activity</span></div>
+            <img src="../assets/go207/dash-statewide.webp" width="1996" height="1818" loading="lazy" alt="GO207 data dashboard, Cultural activity across Maine: filters for category, audience, county, season, month and day, CSV and PDF download buttons, key numbers such as events listed and busiest season, and a map of event locations colored by category" />
+            <figcaption>Cultural activity across Maine: filters, key numbers and an event map.</figcaption>
           </figure>
-          <figure class="shot reveal" style="--rd:.1s">
-            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>go207 · explore more</span></div>
-            <img src="../assets/go207/explore-more.webp" width="2000" height="1202" loading="lazy" alt="GO207 Explore More page: a list of other cultural calendars across Maine, grouped into Statewide, Southern and Central cards" />
-            <figcaption>Explore More: points people to other cultural calendars across Maine.</figcaption>
+          <figure class="shot reveal">
+            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>dashboard · trends</span></div>
+            <img src="../assets/go207/dash-trends.jpg" width="1878" height="1426" loading="lazy" alt="Dashboard charts of event listings by category, by season, by day of week and by month" />
+            <figcaption>Listings by category, season, day of week and month.</figcaption>
+          </figure>
+        </div>
+        <h3 class="g-dash-h"><span>View 2</span>Platform engagement: how people use GO207</h3>
+        <div class="shots shots-pair">
+          <figure class="shot reveal">
+            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>dashboard · website engagement</span></div>
+            <img src="../assets/go207/dash-engagement.webp" width="2000" height="1677" loading="lazy" alt="Website engagement view: a time-period picker, totals for event clicks, saves, page views, filter uses and downloads, and charts of event clicks by category and town, most-clicked events and most-used dashboard filters" />
+            <figcaption>Website engagement: clicks by category and town, top events and top filters.</figcaption>
+          </figure>
+          <figure class="shot reveal">
+            <div class="cs-win-bar"><span class="dots"><i></i><i></i><i></i></span><span>dashboard · interactions</span></div>
+            <img src="../assets/go207/dash-interactions.webp" width="2000" height="1094" loading="lazy" alt="Charts of event clicks by page, page views by page, and a stacked bar chart of interactions per day" />
+            <figcaption>Interactions per day: views, clicks, saves and downloads.</figcaption>
           </figure>
         </div>
       </div>
     </section>
 
-        <!-- ============ HOW IT EVOLVED ============ -->
-    <section class="cs-sec" id="evolution">
+    <!-- ============ 08 OUTCOME ============ -->
+    <section class="cs-sec" id="outcome">
       <div class="wrap cs-grid">
-        <span class="cs-label">07 · How it evolved</span>
+        <span class="cs-label">08 · Outcome</span>
         <div class="cs-body reveal">
-          <h2 class="h-display">From a photo-led draft <span class="tone-2">to a site for locals.</span></h2>
-          <p>The first Figma design looked good, but it was speaking to the wrong people. Feedback, a cut feature and a new logo took it somewhere warmer.</p>
-          <ol class="evo" style="--n:4">
-            <li class="evo-step">
-              <figure class="evo-shot"><img src="../assets/go207/v1-figma-home.jpg?v=2" alt="First GO207 homepage design in Figma: a dark concert photo with the serif headline Maine runs on creativity" loading="lazy" /></figure>
-              <span class="evo-stage">Start</span>
-              <h3>A photo-led first design in Figma.</h3>
-              <p>Dark event photography, a serif headline, and accounts so people could save events and get a feed for their part of Maine.</p>
-            </li>
-            <li class="evo-step">
-              <figure class="evo-shot"><img src="../assets/go207/v1-why-maine.jpg" alt="The Why Maine? section of the first design, with Live Music, Arts and Culture, and Trails and Coast cards" loading="lazy" /></figure>
-              <span class="evo-stage">Feedback</span>
-              <h3>It read like a tourism site.</h3>
-              <p>Founder feedback in our weekly meetings pointed the same way: GO207 is for people who already live here, not visitors deciding whether to come. The founder also decided accounts weren't needed, so sign-in was cut.</p>
-            </li>
-            <li class="evo-step">
-              <figure class="evo-shot fit"><img src="../assets/go207/logo-wordmark.jpg" alt="GO207 wordmark in coral and navy with teal clapping hands" loading="lazy" /></figure>
-              <span class="evo-stage">New logo</span>
-              <h3>A logo to build around.</h3>
-              <p>I designed the clapping-hands GO207 mark and refined it with ChatGPT. The homepage was then redesigned around it.</p>
-            </li>
-            <li class="evo-step">
-              <figure class="evo-shot"><img src="../assets/go207/home-hero.webp" alt="GO207 homepage in final testing" loading="lazy" /></figure>
-              <span class="evo-stage">Final testing</span>
-              <h3>The event-first homepage, now in final testing.</h3>
-              <p>A lighter, community feel led by the logo, with events as the focus and category rows filled from the AI-tagged data.</p>
-            </li>
-          </ol>
+          <h2 class="h-display">In final testing, <span class="tone-2">with a founder on board.</span></h2>
+          <div class="g-out">
+            <div class="g-out-col">
+              <p class="gk-h">What the founder liked</p>
+              <ul class="ticks">
+                <li>The minimal, event-first design</li>
+                <li>The proposed engagement analytics</li>
+                <li><b>Shareable reports</b> for local businesses, most of all</li>
+              </ul>
+            </div>
+            <div class="g-out-col">
+              <p class="gk-h">Still open</p>
+              <ul class="g-q">
+                <li>Will the founder keep it running alone?</li>
+                <li>Will the AI tags hold up as listings grow?</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -279,31 +334,37 @@
     <!-- ============ HOW I USED AI ============ -->
     <section class="cs-sec" id="ai-process">
       <div class="wrap cs-grid">
-        <span class="cs-label">08 · AI in my process</span>
+        <span class="cs-label">09 · AI in my process</span>
         <div class="cs-body reveal">
           <h2 class="h-display">How I used AI <span class="tone-2">along the way.</span></h2>
-          <p>Where AI sped up the work, and where my own judgment had to take over.</p>
           <div class="aip-wrap">
             <table class="aip">
               <thead><tr><th>Stage</th><th>Tool</th><th>What I used it for</th><th>What I kept or changed</th></tr></thead>
               <tbody>
-                <tr><td>Branding</td><td>ChatGPT</td><td>Refining the GO207 logo I designed: trying the clapping-hands icon as filled, solid and outline versions, and as a full wordmark.</td><td>I kept the coral-and-navy wordmark with teal hands. It became the centerpiece of the homepage.</td></tr><tr><td>Research &amp; synthesis</td><td>Claude</td><td>Summarizing and organizing notes from founder meetings and research.</td><td>I pulled the three priorities out of them (community first, useful insights, long-term independence), then refined them with the founder.</td></tr>
+                <tr><td>Branding</td><td>ChatGPT</td><td>Trying filled, solid and outline versions of my logo.</td><td>Kept the coral-and-navy wordmark with teal hands.</td></tr><tr><td>Research &amp; synthesis</td><td>Claude</td><td>Organizing notes from founder meetings.</td><td>I drew out the three priorities and refined them with the founder.</td></tr>
               </tbody>
             </table>
           </div>
-          <figure class="shot evo-figure"><img src="../assets/go207/logo-icon-versions.jpg" alt="Four versions of the clapping-hands icon explored with ChatGPT: filled with outline, solid, outline only, and an alternate filled version" loading="lazy" /><figcaption>Icon versions I explored with ChatGPT while refining the logo.</figcaption></figure>
-          <p class="cs-caption">Separate from the product feature: the Gemini event tagging (see Build) was built by the team. This table is about how AI helped my own work.</p>
+          <p class="cs-caption">The Gemini event tagging was a team feature. This table covers my own process.</p>
         </div>
       </div>
     </section>
 
-    <!-- ============ 12 REFLECTION ============ -->
-    <section class="cs-sec cs-reflect">
-      <div class="wrap">
-        <span class="cs-label">09 · Reflection</span>
-        <blockquote class="cs-big-quote reveal">GO207 is still in final testing, so the real test is ahead. <span class="tone-2">Will the founder keep it running alone, and will the AI tags hold up as more listings arrive?</span></blockquote>
+    <!-- ============ 10 REFLECTION ============ -->
+    <section class="cs-sec" id="reflection">
+      <div class="wrap cs-grid">
+        <span class="cs-label">10 · Reflection</span>
+        <div class="cs-body reveal">
+          <h2 class="h-display">The right solution <span class="tone-2">isn't the most advanced one.</span></h2>
+          <p>It's the one that best supports the people who depend on it. Three trade-offs shaped GO207:</p>
+          <ol class="g-cons">
+            <li><b>Community over tourism</b><span>Everyday local discovery, not destination promotion.</span></li>
+            <li><b>Events over decoration</b><span>A minimal design that puts the events first.</span></li>
+            <li><b>Maintainability over complexity</b><span>Tools the team can run without developers.</span></li>
+          </ol>
         <div class="cs-skills reveal">
-          <span>Product strategy</span><span>Stakeholder interviews</span><span>Project management</span><span>UI/UX design</span><span>Information architecture</span><span>Prototyping</span><span>Front-end development</span><span>API integration</span><span>Gemini API</span><span>AI-powered product design</span><span>CMS development</span><span>Functional testing</span><span>Client communication</span>
+          <span>UI/UX design</span><span>Prototyping</span><span>Front-end development</span><span>Stakeholder interviews</span><span>Project management</span><span>AI-powered product design</span>
+        </div>
         </div>
       </div>
     </section>
@@ -317,21 +378,25 @@
           <span class="next-line">Everything it can do, now easy to find.</span>
           <span class="next-go" aria-hidden="true">→</span>
         </a>
-        <a class="sticker back back-bottom" href="../index.html#work">← Back to all work</a>
       </div>
     </section>
   </main>
 
-  <footer class="cs-footer">
-    <div class="wrap cs-footer-in">
-      <span>© 2026 Honey Virani</span>
-      <span class="cs-footer-links">
-        <a href="https://www.linkedin.com/in/honey-virani" target="_blank" rel="noopener">LinkedIn ↗</a>
-        <a href="mailto:virani.ho@northeastern.edu">virani.ho@northeastern.edu</a>
-      </span>
+  <footer class="cs-footer cj-foot">
+    <img class="cs-bg" src="../assets/nature/leaf.jpg" alt="" width="1680" height="945" loading="lazy" />
+    <div class="cj-foot-in">
+      <h2>Let's talk</h2>
+      <p>Open to Summer 2027 internships in product design, UX research and UX engineering.</p>
+      <div class="cj-links">
+        <a class="cj-btn" href="mailto:virani.ho@northeastern.edu">Email me</a>
+        <a class="cj-btn ghost" href="https://www.linkedin.com/in/honey-virani" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="cj-btn ghost" href="../assets/Honey_Virani_Resume.pdf" download>Resume ↓</a>
+      </div>
+      <div class="cj-legal"><span>© 2026 Honey Virani</span><span>Designed &amp; coded in Portland, Maine</span></div>
     </div>
   </footer>
 
   <script src="../js/case.js?v=10"></script>
+  <script src="../js/case-chrome.js?v=1"></script>
 </body>
 </html>
